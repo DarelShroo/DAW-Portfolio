@@ -14,20 +14,25 @@
     messages: ChatMessage[];
   }
 
+
   const chatRef = ref<HTMLDivElement | null>(null);
 
-  const { messages } = defineProps<Props>();
-  watch(
-    () => messages,
-    (newMessages) => {
-      console.log('messages cambió', newMessages.length);
+  const props = defineProps<Props>();
+
+  watch(props, () => {
+
+    setTimeout(() => {
+      
       chatRef.value?.scrollTo({
         top: chatRef.value.scrollHeight,
-        behavior: 'smooth',
-      });
-    },
-    { deep: true },
-  );
+        behavior: 'smooth'
+      })
+
+    }, 100)
+
+
+  })
+
 </script>
 
 <style scoped></style>

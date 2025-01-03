@@ -50,10 +50,11 @@
 
   const sendMessage = () => {
     if (!message.value) return;
+    if (message.value.trim().length === 0) return;
 
     emits('sendMessage', message.value);
 
-    message.value = ''
+    message.value = '';
   };
 </script>
 <style scoped></style>
