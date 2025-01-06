@@ -1,7 +1,7 @@
 <template>
     <section>
         <img v-if="!showPokemon" class="brightness-0 h-[200px]" :src="pokemonImage()" />
-        <img v-else class="h-[200px]" :src="pokemonImage()" alt="Pokemon image" />
+        <img v-else class="fade-in h-[200px]" :src="pokemonImage()" alt="Pokemon image" />
     </section>
 </template>
 

@@ -5,31 +5,32 @@ import {
   type PokemonListResponse,
 } from '../interfaces';
 import { pokemonApi } from '../api/pokemonApi';
-import confetti from 'canvas-confetti'
+import confetti from 'canvas-confetti';
 
 export const usePokemonGame = () => {
   const gameStatus = ref<GameStatus>(GameStatus.Playing);
   const pokemons = ref<Pokemon[]>([]);
-  const pokemonsOptions = ref<Pokemon[]>([]);
+  const pokemonOptions = ref<Pokemon[]>([]);
 
-  const isLoading = computed(() => pokemons.value.length === 0);
   const randomPokemon = computed(() => {
-    const randomIndex = Math.floor(
-      Math.random() * pokemonsOptions.value.length,
-    );
-    return pokemonsOptions.value[randomIndex];
+    const randomIndex = Math.floor(Math.random() * pokemonOptions.value.length);
+    return pokemonOptions.value[randomIndex];
   });
+  const isLoading = computed(() => pokemons.value.length === 0);
 
   const getPokemons = async (): Promise<Pokemon[]> => {
     const response = await pokemonApi.get<PokemonListResponse>('/?limit=151');
-
-    const pokemonsArray: Pokemon[] = response.data.results.map((pokemon) => {
+    const pokemonsArray = response.data.results.map((pokemon) => {
+      if (!pokemon.url) {
+        // Tratar caso de URL inválida, talvez pular ou usar um valor padrão
+        return { name: pokemon.name, id: 0 };
+      }
+      
       const urlParts = pokemon.url.split('/');
-      const id = parseInt(urlParts[6] ?? 0);
-
+      const id = urlParts.slice(-2, -1)[0] ?? 0;
       return {
         name: pokemon.name,
-        id,
+        id: +id,
       };
     });
 
@@ -38,39 +39,39 @@ export const usePokemonGame = () => {
 
   const getNextRound = (howMany: number = 4) => {
     gameStatus.value = GameStatus.Playing;
-    pokemonsOptions.value = pokemons.value.slice(0, howMany);
+    pokemonOptions.value = pokemons.value.slice(0, howMany);
     pokemons.value = pokemons.value.slice(howMany);
   };
 
   const checkAnswer = (id: number) => {
-    const hasWon = randomPokemon.value.id === id
+    const hasWon = randomPokemon.value.id === id;
 
     if (hasWon) {
-      gameStatus.value = GameStatus.Won
+      gameStatus.value = GameStatus.Won;
       confetti({
         particleCount: 300,
         spread: 150,
-        origin: {y: 0.6}
-      })
-      return
+        origin: { y: 0.6 },
+      });
+      return;
     }
-    gameStatus.value = GameStatus.Lost
-  } 
+
+    gameStatus.value = GameStatus.Lost;
+  };
 
   onMounted(async () => {
-    setTimeout(async () => {
-      pokemons.value = await getPokemons();
-      getNextRound();
-      console.log(pokemonsOptions.value);
-    }, 500);
+    pokemons.value = await getPokemons();
+    getNextRound();
   });
 
   return {
     gameStatus,
     isLoading,
-    getNextOptions: getNextRound,
-    pokemonsOptions,
+    pokemonOptions,
     randomPokemon,
-    checkAnswer
+
+    // Methods
+    getNextRound,
+    checkAnswer,
   };
 };

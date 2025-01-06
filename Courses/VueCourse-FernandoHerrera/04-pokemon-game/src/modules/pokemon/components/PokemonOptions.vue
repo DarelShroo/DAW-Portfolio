@@ -3,7 +3,7 @@
     <button
       v-for="{ name, id } in options"
       :key="id"
-      :class="['capitalize disabled:shadow disabled:bg-gray-100', {
+      :class="['capitalize disabled:shadow-none disabled:bg-gray-100', {
         correct: id === correctAnswer && blockSelection,
         incorrect: id !== correctAnswer && blockSelection
       }]"
