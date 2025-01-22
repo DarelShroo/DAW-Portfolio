@@ -11,26 +11,29 @@
         </tr>
       </thead>
       <tbody>
-        <tr class="hover">
-          <th>2</th>
-          <td>Hart Hagerty</td>
-          <td>Desktop Support Technician</td>
-          <td>Purple</td>
+        <tr v-for="(project, index) in projectsStore.projectsWithCompletion" :key="project.id" class="hover">
+          <th>{{ index + 1 }}</th>
+          <td>{{ project.name }}</td>
+          <td>{{ project.taskCount }}</td>
+          <td>
+            <progress class="progress progress-primary w-56" :value="project.completion" max="100" >
+            </progress>
+          </td>
         </tr>
       </tbody>
     </table>
 
     <input-modal
-      :place-holder="'Nombre del proyecto'"
-      :title="'Hello!'"
-      :sub-title="'Dale un nombre único a tus proyectos'"
-      :description="'Press ESC key or click the button bwelow to close'"
-      :open="modelOpen"
-      @close="modelOpen = false"
-      @value="onNewValue($event)"
+      :open="modalOpen"
+      @close="modalOpen = false"
+      @value="projectsStore.addProject"
+      placeHolder="Ingrese el nombre del proyecto"
+      title="Nuevo proyecto"
+      sub-title="Dale un nombre único a tu proyecto"
+      description="El nombre debe ser unico"
     />
 
-    <fab-button @click="modelOpen = true">
+    <fab-button @click="modalOpen = true">
       <add-circle />
     </fab-button>
 
@@ -46,7 +49,7 @@
       <template #footer>
         <div class="flex justify-end">
           <button @click="customModalOpen = false" class="btn mr-4">Close</button>
-          <button class="btn btn-primary">Aceptar</button>
+          <button @click="customModalOpen = false" class="btn btn-primary">Aceptar</button>
         </div>
       </template>
     </custom-modal>
@@ -64,13 +67,14 @@ import InputModal from '@/modules/common/components/InputModal.vue'
 import { ref } from 'vue'
 import CustomModal from '@/modules/common/components/CustomModal.vue'
 import ModalIcon from '@/modules/common/icons/ModalIcon.vue'
+import { useProjectsStore } from '../store/projects.store'
 
-const modelOpen = ref(false)
+const projectsStore = useProjectsStore()
+
+const modalOpen = ref(false)
 const customModalOpen = ref(false)
 
-const onNewValue = (projectName: string) => {
-  console.log(projectName)
-}
+
 </script>
 
 <style scoped>
@@ -87,3 +91,12 @@ const onNewValue = (projectName: string) => {
   @apply bottom-10 right-10;
 }
 </style>
+
+import FabButton from '@/modules/common/components/FabButton.vue' import AddCircle from
+'@/modules/common/icons/AddCircle.vue' import InputModal from
+'@/modules/common/components/InputModal.vue' import { ref } from 'vue' import CustomModal from
+'@/modules/common/components/CustomModal.vue' import ModalIcon from
+'@/modules/common/icons/ModalIcon.vue' import { useProjectsStore } from '../store/projects.store'
+const projectsStore = useProjectsStore() const modelOpen = ref(false) const customModalOpen =
+ref(false) const onNewValue = (projectName: string) => { console.log('onNewValue')
+projectsStore.projects.push({ id: '3', name: projectName, tasks: [] }) }
