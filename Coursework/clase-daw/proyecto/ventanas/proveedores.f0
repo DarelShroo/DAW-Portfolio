@@ -1,0 +1,632 @@
+{
+  "id": "smart-economat-browser",
+  "type": "Doc",
+  "parent": null,
+  "children": [
+    {
+      "id": "main-page",
+      "type": "Page",
+      "parent": "smart-economat-browser",
+      "name": "Página Proveedores",
+      "pageOrigin": [200, 200],
+      "pageScale": 1,
+      "children": [
+        {
+          "id": "UHsvdiDj8fo4fnA_BpITH",
+          "type": "Frame",
+          "parent": "main-page",
+          "name": "Browser",
+          "tags": ["frame", "browser"],
+          "rotatable": false,
+          "containable": true,
+          "width": 1280,
+          "height": 800,
+          "strokeWidth": 2,
+          "strokePattern": [0],
+          "fillStyle": "none",
+          "fontFamily": "Loranthus",
+          "fontSize": 18,
+          "properties": [
+            {
+              "name": "Buttons",
+              "type": "boolean",
+              "value": true
+            }
+          ],
+          "scripts": [
+            {
+              "id": "render",
+              "script": "(do\n (def! l (. shape :left))\n (def! r (. shape :right))\n (def! t (. shape :top))\n (def! b (. shape :bottom))\n (def! g 1)\n (def! seed (. shape :getSeed))\n (def! c (. shape :corners))\n (def! h 76)\n (def! yc (+ t 16))\n (def! buttons (. shape :getPropertyValue \"Buttons\"))\n (. canvas :strokeRoundRect (- l g) (- t g) (+ r g) (+ b g) c seed)\n (if buttons\n (do \n (. canvas :ellipse (+ l 14) (- yc 5) (+ l 24) (+ yc 5) (+ seed 2))\n (. canvas :ellipse (+ l 32) (- yc 5) (+ l 42) (+ yc 5) (+ seed 3))\n (. canvas :ellipse (+ l 50) (- yc 5) (+ l 60) (+ yc 5) (+ seed 4)))))"
+            }
+          ],
+          "corners": [12, 12, 12, 12],
+          "textEditable": false,
+          "children": [
+            {
+              "id": "VqOwRApmU-Anr68FHut0D",
+              "type": "Rectangle",
+              "parent": "UHsvdiDj8fo4fnA_BpITH",
+              "name": "BrowserHeader",
+              "tags": ["browser-header"],
+              "movable": "parent",
+              "sizable": "vert",
+              "rotatable": false,
+              "movableParentFilter": "#browser",
+              "connectable": false,
+              "width": 1280,
+              "height": 76,
+              "strokeWidth": 0,
+              "strokePattern": [0],
+              "fillColor": "#4A90E2",
+              "fontFamily": "Loranthus",
+              "fontSize": 18,
+              "constraints": [
+                {
+                  "id": "align-to-parent",
+                  "horz": "fill",
+                  "vert": "top",
+                  "horzOffset": 0,
+                  "vertOffset": 0,
+                  "query": "#browser",
+                  "innerArea": false
+                },
+                {
+                  "id": "align-children",
+                  "orient": "top",
+                  "align": "fill",
+                  "query": "#browser-item",
+                  "fillLast": false,
+                  "gap": 0
+                }
+              ],
+              "padding": [0, 10, 0, 10],
+              "borders": [false, false, true, false],
+              "horzAlign": "right",
+              "children": [
+                {
+                  "id": "32s7bQRMeayakOBab-Fld",
+                  "type": "Text",
+                  "parent": "VqOwRApmU-Anr68FHut0D",
+                  "name": "BrowserTitle",
+                  "tags": ["browser-item"],
+                  "movable": "parent",
+                  "sizable": "none",
+                  "rotatable": false,
+                  "movableParentFilter": "#browser-header",
+                  "connectable": false,
+                  "left": 10,
+                  "width": 1260,
+                  "height": 34,
+                  "strokeWidth": 0,
+                  "strokePattern": [0],
+                  "fillColor": "$transparent",
+                  "fontFamily": "Loranthus",
+                  "fontSize": 20,
+                  "padding": [6, 6, 6, 6],
+                  "text": {
+                    "type": "doc",
+                    "content": [
+                      {
+                        "type": "paragraph",
+                        "attrs": { "textAlign": "center" },
+                        "content": [{ "type": "text", "text": "Smart Economat" }]
+                      }
+                    ]
+                  }
+                },
+                {
+                  "id": "EdTdESibfYBAK1el2cxwP",
+                  "type": "Rectangle",
+                  "parent": "VqOwRApmU-Anr68FHut0D",
+                  "name": "BrowserURL",
+                  "tags": ["browser-item"],
+                  "movable": "parent",
+                  "sizable": "none",
+                  "rotatable": false,
+                  "movableParentFilter": "#browser-header",
+                  "left": 10,
+                  "top": 34,
+                  "width": 1260,
+                  "height": 32,
+                  "strokeWidth": 0,
+                  "strokePattern": [0],
+                  "fontFamily": "Loranthus",
+                  "padding": [0, 0, 0, 12],
+                  "corners": [12, 12, 12, 12],
+                  "text": {
+                    "type": "doc",
+                    "content": [
+                      {
+                        "type": "paragraph",
+                        "attrs": { "textAlign": "left" },
+                        "content": [
+                          { "type": "text", "text": "http://smart-economat.com/proveedores" }
+                        ]
+                      }
+                    ]
+                  },
+                  "horzAlign": "left"
+                }
+              ]
+            },
+            {
+              "id": "3j24l1fgLEC70p08vTCIP",
+              "type": "Rectangle",
+              "parent": "UHsvdiDj8fo4fnA_BpITH",
+              "name": "MainContent",
+              "left": 200,
+              "top": 76,
+              "width": 1080,
+              "height": 724,
+              "strokeWidth": 0,
+              "fillColor": "#F5F5F5"
+            },
+            {
+              "id": "nsCykYpITYSm861t-ROvE",
+              "type": "Rectangle",
+              "parent": "UHsvdiDj8fo4fnA_BpITH",
+              "left": 220,
+              "top": 100,
+              "width": 1040,
+              "height": 680,
+              "strokeColor": "#E0E0E0",
+              "fillColor": "#FFFFFF",
+              "corners": [8, 8, 8, 8]
+            },
+            {
+              "id": "page-title",
+              "type": "Text",
+              "parent": "UHsvdiDj8fo4fnA_BpITH",
+              "left": 240,
+              "top": 120,
+              "width": 300,
+              "height": 36,
+              "fontFamily": "Loranthus",
+              "fontSize": 28,
+              "text": {
+                "type": "doc",
+                "content": [
+                  {
+                    "type": "paragraph",
+                    "attrs": { "textAlign": "left" },
+                    "content": [
+                      {
+                        "type": "text",
+                        "text": "Proveedores",
+                        "attrs": { "color": "#333333", "fontWeight": "bold" }
+                      }
+                    ]
+                  }
+                ]
+              }
+            },
+            {
+              "id": "search-container",
+              "type": "Rectangle",
+              "parent": "UHsvdiDj8fo4fnA_BpITH",
+              "children": [
+                {
+                  "id": "search-icon",
+                  "type": "Icon",
+                  "parent": "search-container",
+                  "name": "search",
+                  "description": "text\naccount\nsocial",
+                  "tags": ["find", "scan", "magnifier", "magnifying glass"],
+                  "movable": "parent",
+                  "sizable": "none",
+                  "rotatable": false,
+                  "movableParentFilter": "#search-input",
+                  "left": 246,
+                  "top": 178,
+                  "width": 24,
+                  "height": 24,
+                  "strokeWidth": 2,
+                  "fontFamily": "Loranthus",
+                  "roughness": 1,
+                  "constraints": [
+                    {
+                      "id": "align-to-parent",
+                      "horz": "left",
+                      "vert": "middle",
+                      "horzOffset": 6,
+                      "vertOffset": 0,
+                      "query": "#search-input",
+                      "innerArea": false
+                    },
+                    {
+                      "id": "inherit-styles",
+                      "opacity": true,
+                      "stroke": false,
+                      "fill": false,
+                      "font": false,
+                      "textAlignment": false,
+                      "query": ""
+                    }
+                  ],
+                  "viewWidth": 24,
+                  "viewHeight": 24,
+                  "data": [
+                    { "cmd": "circle", "cx": 11, "cy": 11, "r": 8 },
+                    { "cmd": "path", "d": [["M", 21, 21], ["l", -4.3, -4.3]] }
+                  ]
+                }
+              ],
+              "name": "Search",
+              "tags": ["form", "search-input"],
+              "rotatable": false,
+              "left": 240,
+              "top": 170,
+              "width": 500,
+              "height": 40,
+              "strokeWidth": 2,
+              "fontColor": "$gray8",
+              "fontFamily": "Loranthus",
+              "roughness": 1,
+              "padding": [0, 8, 0, 32],
+              "corners": [8, 8, 8, 8],
+              "text": {
+                "type": "doc",
+                "content": [
+                  {
+                    "type": "paragraph",
+                    "attrs": { "textAlign": "left" },
+                    "content": [{ "type": "text", "text": "Buscar proveedores..." }]
+                  }
+                ]
+              },
+              "wordWrap": true,
+              "horzAlign": "left"
+            },
+            {
+              "id": "add-supplier-button",
+              "type": "Rectangle",
+              "parent": "UHsvdiDj8fo4fnA_BpITH",
+              "left": 760,
+              "top": 170,
+              "width": 200,
+              "height": 40,
+              "strokeWidth": 0,
+              "fillColor": "$blue3",
+              "fontFamily": "Loranthus",
+              "corners": [8, 8, 8, 8],
+              "text": {
+                "type": "doc",
+                "content": [
+                  {
+                    "type": "paragraph",
+                    "attrs": { "textAlign": "center" },
+                    "content": [
+                      {
+                        "type": "text",
+                        "text": "Añadir Proveedor",
+                        "attrs": { "color": "#FFFFFF", "fontWeight": "bold" }
+                      }
+                    ]
+                  }
+                ]
+              },
+              "wordWrap": true
+            },
+            {
+              "id": "add-delivery-note-button",
+              "type": "Rectangle",
+              "parent": "UHsvdiDj8fo4fnA_BpITH",
+              "left": 980,
+              "top": 170,
+              "width": 200,
+              "height": 40,
+              "strokeWidth": 0,
+              "fillColor": "$blue3",
+              "fontFamily": "Loranthus",
+              "corners": [8, 8, 8, 8],
+              "text": {
+                "type": "doc",
+                "content": [
+                  {
+                    "type": "paragraph",
+                    "attrs": { "textAlign": "center" },
+                    "content": [
+                      {
+                        "type": "text",
+                        "text": "Añadir Albarán",
+                        "attrs": { "color": "#FFFFFF", "fontWeight": "bold" }
+                      }
+                    ]
+                  }
+                ]
+              },
+              "wordWrap": true
+            },
+            {
+              "id": "suppliers-table",
+              "type": "Rectangle",
+              "parent": "UHsvdiDj8fo4fnA_BpITH",
+              "left": 240,
+              "top": 220,
+              "width": 1000,
+              "height": 500,
+              "strokeColor": "#E0E0E0",
+              "fillColor": "#FFFFFF",
+              "corners": [8, 8, 8, 8]
+            },
+            {
+              "id": "table-header",
+              "type": "Rectangle",
+              "parent": "UHsvdiDj8fo4fnA_BpITH",
+              "left": 240,
+              "top": 220,
+              "width": 1000,
+              "height": 40,
+              "strokeWidth": 0,
+              "fillColor": "#F8F9FA",
+              "fontFamily": "Loranthus",
+              "text": {
+                "type": "doc",
+                "content": [
+                  {
+                    "type": "paragraph",
+                    "attrs": { "textAlign": "left" },
+                    "content": [
+                      {
+                        "type": "text",
+                        "text": "Nombre | Dirección | Teléfono | Email | Calificación | Tiempo Entrega | Acciones",
+                        "attrs": { "color": "#495057", "fontWeight": "bold" }
+                      }
+                    ]
+                  }
+                ]
+              }
+            },
+            {
+              "id": "supplier-row-1",
+              "type": "Rectangle",
+              "parent": "UHsvdiDj8fo4fnA_BpITH",
+              "left": 240,
+              "top": 260,
+              "width": 1000,
+              "height": 40,
+              "strokeWidth": 0,
+              "fillColor": "$transparent",
+              "fontFamily": "Loranthus",
+              "text": {
+                "type": "doc",
+                "content": [
+                  {
+                    "type": "paragraph",
+                    "attrs": { "textAlign": "left" },
+                    "content": [
+                      {
+                        "type": "text",
+                        "text": "Proveedor A | Calle 123, Madrid | +34 912 345 678 | proveedorA@example.com | 4.5 | 3 días | Editar / Eliminar"
+                      }
+                    ]
+                  }
+                ]
+              }
+            },
+            {
+              "id": "supplier-row-2",
+              "type": "Rectangle",
+              "parent": "UHsvdiDj8fo4fnA_BpITH",
+              "left": 240,
+              "top": 300,
+              "width": 1000,
+              "height": 40,
+              "strokeWidth": 0,
+              "fillColor": "$transparent",
+              "fontFamily": "Loranthus",
+              "text": {
+                "type": "doc",
+                "content": [
+                  {
+                    "type": "paragraph",
+                    "attrs": { "textAlign": "left" },
+                    "content": [
+                      {
+                        "type": "text",
+                        "text": "Proveedor B | Avenida 456, Barcelona | +34 987 654 321 | proveedorB@example.com | 4.0 | 5 días | Editar / Eliminar"
+                      }
+                    ]
+                  }
+                ]
+              }
+            },
+            {
+              "id": "pagination",
+              "type": "Rectangle",
+              "parent": "UHsvdiDj8fo4fnA_BpITH",
+              "left": 240,
+              "top": 730,
+              "width": 1000,
+              "height": 40,
+              "strokeWidth": 0,
+              "fillColor": "$transparent",
+              "fontFamily": "Loranthus",
+              "text": {
+                "type": "doc",
+                "content": [
+                  {
+                    "type": "paragraph",
+                    "attrs": { "textAlign": "center" },
+                    "content": [
+                      { "type": "text", "text": "< Anterior | 1 | 2 | 3 | ... | Siguiente >" }
+                    ]
+                  }
+                ]
+              }
+            },
+            {
+              "id": "suppliers-sidebar",
+              "type": "Rectangle",
+              "parent": "UHsvdiDj8fo4fnA_BpITH",
+              "name": "Sidebar",
+              "containable": true,
+              "left": 0,
+              "top": 76,
+              "width": 200,
+              "height": 724,
+              "strokeColor": "#E0E0E0",
+              "fillColor": "#F8F9FA",
+              "children": [
+                {
+                  "id": "sidebar-item-1",
+                  "type": "Rectangle",
+                  "parent": "suppliers-sidebar",
+                  "left": 20,
+                  "top": 99,
+                  "width": 160,
+                  "height": 40,
+                  "strokeWidth": 0,
+                  "fillColor": "$transparent",
+                  "fontFamily": "Loranthus",
+                  "corners": [6, 6, 6, 6],
+                  "text": {
+                    "type": "doc",
+                    "content": [
+                      {
+                        "type": "paragraph",
+                        "attrs": { "textAlign": "left" },
+                        "content": [
+                          { "type": "text", "text": "📊 Dashboard", "attrs": { "color": "#6C757D" } }
+                        ]
+                      }
+                    ]
+                  }
+                },
+                {
+                  "id": "sidebar-item-2",
+                  "type": "Rectangle",
+                  "parent": "suppliers-sidebar",
+                  "left": 20,
+                  "top": 138,
+                  "width": 160,
+                  "height": 40,
+                  "strokeWidth": 0,
+                  "fillColor": "$transparent",
+                  "fontFamily": "Loranthus",
+                  "corners": [6, 6, 6, 6],
+                  "text": {
+                    "type": "doc",
+                    "content": [
+                      {
+                        "type": "paragraph",
+                        "attrs": { "textAlign": "left" },
+                        "content": [
+                          { "type": "text", "text": "📦 Productos", "attrs": { "color": "#6C757D" } }
+                        ]
+                      }
+                    ]
+                  }
+                },
+                {
+                  "id": "sidebar-item-3",
+                  "type": "Rectangle",
+                  "parent": "suppliers-sidebar",
+                  "left": 20,
+                  "top": 186,
+                  "width": 160,
+                  "height": 40,
+                  "strokeWidth": 0,
+                  "fillColor": "$transparent",
+                  "fontFamily": "Loranthus",
+                  "corners": [6, 6, 6, 6],
+                  "text": {
+                    "type": "doc",
+                    "content": [
+                      {
+                        "type": "paragraph",
+                        "attrs": { "textAlign": "left" },
+                        "content": [
+                          { "type": "text", "text": "📝 Pedidos", "attrs": { "color": "#6C757D" } }
+                        ]
+                      }
+                    ]
+                  }
+                },
+                {
+                  "id": "sidebar-item-4",
+                  "type": "Rectangle",
+                  "parent": "suppliers-sidebar",
+                  "left": 20,
+                  "top": 235,
+                  "width": 160,
+                  "height": 40,
+                  "strokeWidth": 0,
+                  "fillColor": "$transparent",
+                  "fontFamily": "Loranthus",
+                  "corners": [6, 6, 6, 6],
+                  "text": {
+                    "type": "doc",
+                    "content": [
+                      {
+                        "type": "paragraph",
+                        "attrs": { "textAlign": "left" },
+                        "content": [
+                          { "type": "text", "text": "👨‍🍳 Recetas", "attrs": { "color": "#6C757D" } }
+                        ]
+                      }
+                    ]
+                  }
+                },
+                {
+                  "id": "sidebar-item-5",
+                  "type": "Rectangle",
+                  "parent": "suppliers-sidebar",
+                  "left": 20,
+                  "top": 279,
+                  "width": 160,
+                  "height": 40,
+                  "strokeWidth": 0,
+                  "fillColor": "$transparent",
+                  "fontFamily": "Loranthus",
+                  "corners": [6, 6, 6, 6],
+                  "text": {
+                    "type": "doc",
+                    "content": [
+                      {
+                        "type": "paragraph",
+                        "attrs": { "textAlign": "left" },
+                        "content": [
+                          { "type": "text", "text": "📋 Inventario", "attrs": { "color": "#6C757D" } }
+                        ]
+                      }
+                    ]
+                  }
+                },
+                {
+                  "id": "sidebar-item-6",
+                  "type": "Rectangle",
+                  "parent": "suppliers-sidebar",
+                  "left": 20,
+                  "top": 323,
+                  "width": 160,
+                  "height": 40,
+                  "strokeWidth": 0,
+                  "fillColor": "$blue6",
+                  "fontFamily": "Loranthus",
+                  "corners": [6, 6, 6, 6],
+                  "text": {
+                    "type": "doc",
+                    "content": [
+                      {
+                        "type": "paragraph",
+                        "attrs": { "textAlign": "left" },
+                        "content": [
+                          {
+                            "type": "text",
+                            "text": "🏭 Proveedores",
+                            "attrs": { "color": "#FFFFFF", "fontWeight": "bold" }
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
