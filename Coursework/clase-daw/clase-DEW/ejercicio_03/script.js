@@ -1,4 +1,4 @@
-const API_URL = 'https://pokeapi.co/api/v2/pokemon';
+const API_URL = 'https://pokeapi.co/api/v2/pokemon/';
 
 // Obtener Pokémon
 async function getPokemon(id) {
@@ -19,31 +19,31 @@ async function getPokemon(id) {
 // Generar Card
 function generateCard(pokemon) {
   const card = document.createElement('div');
-  card.className = "card_pokemon"
+  card.className = 'card_pokemon';
   card.classList.add('pokemon-card');
 
   const id = document.createElement('div');
-  id.className = 'id_pokemon'
+  id.className = 'id_pokemon';
   id.innerText = `#${pokemon.id}`;
 
   const nombre = document.createElement('div');
-  id.className = 'nombre_pokemon';
+  nombre.className = 'nombre_pokemon';
   nombre.innerText = pokemon.name;
 
   const tipo = document.createElement('div');
-  id.className = 'tipo_pokemon';
+  tipo.className = 'tipo_pokemon';
   tipo.innerText = `Tipo: ${pokemon.types.map((t) => t.type.name).join(', ')}`;
 
   const altura = document.createElement('div');
-  id.className = 'altura_pokemon';
+  altura.className = 'altura_pokemon';
   altura.innerText = `Altura: ${pokemon.height}`;
 
   const peso = document.createElement('div');
-  id.className = 'peso_pokemon';
+  peso.className = 'peso_pokemon';
   peso.innerText = `Peso: ${pokemon.weight}`;
 
   const imagen = document.createElement('img');
-  id.className = 'imagen_pokemon';
+  imagen.className = 'imagen_pokemon';
   imagen.src = pokemon.sprites.front_default;
   imagen.alt = pokemon.name;
 
@@ -73,7 +73,30 @@ async function generatePokemons(start, end) {
   }
 }
 
+// Buscar Pokémon
+async function searchPokemon(query) {
+  const container = document.querySelector('.container-pokemon');
+  container.innerHTML = ''; // Limpiar contenedor
+  const pokemon = await getPokemon(query);
+  if (pokemon) {
+    const card = generateCard(pokemon);
+    container.appendChild(card);
+  } else {
+    container.innerText = 'Pokémon no encontrado';
+  }
+}
+
 // Llamada inicial
 document.addEventListener('DOMContentLoaded', () => {
   generatePokemons(1, 20);
+
+  // Manejar búsqueda
+  const form = document.getElementById('search-form');
+  form.addEventListener('submit', (event) => {
+    event.preventDefault();
+    const query = document.getElementById('input-search').value.trim();
+    if (query) {
+      searchPokemon(query);
+    }
+  });
 });
