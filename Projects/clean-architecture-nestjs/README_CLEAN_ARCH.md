@@ -32,10 +32,14 @@ src/
 ├── domain/                    # Capa de Dominio
 │   ├── entities/             # Entidades del negocio
 │   │   ├── Product.ts
-│   │   └── User.ts
+│   │   ├── User.ts
+│   │   └── Order.ts
 │   ├── repositories/         # Interfaces de repositorios
 │   │   ├── IProductRepository.ts
-│   │   └── IUserRepository.ts
+│   │   ├── IUserRepository.ts
+│   │   └── IOrderRepository.ts
+│   ├── events/               # Eventos de dominio + bus en memoria
+│   │   └── LowStockEvent.ts
 │   └── errors/               # Errores de dominio
 │       └── DomainError.ts
 ├── application/              # Capa de Aplicación
@@ -43,25 +47,35 @@ src/
 │   │   ├── CreateProduct.ts
 │   │   ├── GetAllProducts.ts
 │   │   ├── CreateUser.ts
+│   │   ├── CreateOrder.ts
 │   │   └── ...
 │   └── dtos/                # Data Transfer Objects
 │       ├── CreateProductDTO.ts
+│       ├── CreateOrderDTO.ts
 │       └── CreateUserDTO.ts
 ├── adapters/                 # Capa de Adaptadores
 │   ├── api/                 # Controladores REST
 │   │   └── controllers/
 │   │       ├── ProductController.ts
-│   │       └── UserController.ts
+│   │       ├── UserController.ts
+│   │       └── OrderController.ts
 │   └── db/                  # Adaptadores de base de datos
 │       ├── entities/        # Entidades de TypeORM
 │       │   ├── ProductEntity.ts
-│       │   └── UserEntity.ts
+│       │   ├── UserEntity.ts
+│       │   └── OrderEntity.ts
 │       └── repositories/    # Implementaciones de repositorios
 │           ├── TypeOrmProductRepository.ts
-│           └── TypeOrmUserRepository.ts
+│           ├── TypeOrmUserRepository.ts
+│           └── TypeOrmOrderRepository.ts
 ├── infrastructure/           # Capa de Infraestructura
-│   └── config/              # Configuraciones
-│       └── database.config.ts
+│   ├── config/              # Configuraciones
+│   │   └── database.config.ts
+│   └── modules/             # Módulos de Nest
+│       ├── CoreModule.ts    # Bus de eventos y servicios compartidos (global)
+│       ├── ProductModule.ts
+│       ├── UserModule.ts
+│       └── OrderModule.ts
 └── shared/                   # Utilidades compartidas
     └── utils/
         └── IdGenerator.ts
@@ -157,6 +171,16 @@ Content-Type: application/json
 GET /products
 ```
 
+#### Productos con inventario bajo
+```http
+GET /products/low-stock?threshold=5
+```
+
+#### Resumen de inventario
+```http
+GET /products/summary?threshold=5
+```
+
 #### Obtener producto por ID
 ```http
 GET /products/:id
@@ -198,6 +222,49 @@ Content-Type: application/json
 ```http
 DELETE /products/:id
 ```
+
+### Orders
+
+#### Crear pedido
+```http
+POST /orders
+Content-Type: application/json
+
+{
+  "userId": "uuid-del-usuario",
+  "items": [
+    { "productId": "uuid-producto", "quantity": 2 }
+  ]
+}
+```
+
+#### Listar pedidos
+```http
+GET /orders
+```
+
+#### Obtener pedido por ID
+```http
+GET /orders/:id
+```
+
+#### Completar pedido
+```http
+PATCH /orders/:id/complete
+```
+
+#### Cancelar pedido
+```http
+PATCH /orders/:id/cancel
+```
+
+> Cada pedido valida la disponibilidad de stock, descuenta existencias y usa eventos de dominio para notificar inventario bajo.
+
+### Notificaciones y Eventos
+
+- El bus de eventos en memoria (`InMemoryEventBus`) está registrado de forma global.
+- El `LowStockNotificationHandler` escucha el evento `product.low_stock` y utiliza un `NotificationService` de infraestructura para emitir alertas (actualmente vía logs).
+- Este patrón facilita reemplazar el mecanismo de notificación por correos, colas, websockets, etc.
 
 ### Users
 
@@ -255,7 +322,12 @@ npm run test:e2e
 
 # Coverage
 npm run test:cov
+
+# Ejecutar en serie (útil en CI)
+npm test -- --runInBand
 ```
+
+- Se añadieron pruebas unitarias para los nuevos casos de uso (`CreateOrder`, `GetLowStockProducts`, `GetInventorySummary`) y se mantienen los tests existentes de dominio e infraestructura.
 
 ## 🐳 Docker
 
@@ -334,4 +406,3 @@ docker-compose down -v
 ## 📄 Licencia
 
 Este proyecto es de código abierto y está disponible bajo la licencia MIT.
-
