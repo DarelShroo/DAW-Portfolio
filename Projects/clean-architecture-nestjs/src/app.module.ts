@@ -4,8 +4,10 @@ import { TypeOrmModule } from '@nestjs/typeorm';
 import { AppController } from './app.controller';
 import { AppService } from './app.service';
 import { databaseConfig } from './infrastructure/config/database.config';
+import { CoreModule } from './infrastructure/modules/CoreModule';
 import { ProductModule } from './infrastructure/modules/ProductModule';
 import { UserModule } from './infrastructure/modules/UserModule';
+import { OrderModule } from './infrastructure/modules/OrderModule';
 
 @Module({
   imports: [
@@ -13,8 +15,10 @@ import { UserModule } from './infrastructure/modules/UserModule';
       isGlobal: true,
     }),
     TypeOrmModule.forRoot(databaseConfig()),
+    CoreModule,
     ProductModule,
     UserModule,
+    OrderModule,
   ],
   controllers: [AppController],
   providers: [AppService],

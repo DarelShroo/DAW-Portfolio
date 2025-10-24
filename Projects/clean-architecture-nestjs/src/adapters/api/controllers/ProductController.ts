@@ -7,6 +7,7 @@ import {
   Delete,
   Body,
   Param,
+  Query,
   HttpCode,
   HttpStatus,
   HttpException,
@@ -23,6 +24,11 @@ import { UpdateProductDTO } from '../../../application/dtos/UpdateProductDTO';
 import { UpdateStockDTO } from '../../../application/dtos/UpdateStockDTO';
 import { ProductResponseDTO } from '../../../application/dtos/ProductResponseDTO';
 import { DomainError } from '../../../domain/errors/DomainError';
+import { GetLowStockProducts } from '../../../application/use-cases/GetLowStockProducts';
+import {
+  GetInventorySummary,
+  InventorySummary,
+} from '../../../application/use-cases/GetInventorySummary';
 
 @Controller('products')
 export class ProductController {
@@ -34,6 +40,8 @@ export class ProductController {
     private readonly deleteProduct: DeleteProduct,
     private readonly increaseStock: IncreaseStock,
     private readonly decreaseStock: DecreaseStock,
+    private readonly getLowStockProducts: GetLowStockProducts,
+    private readonly getInventorySummary: GetInventorySummary,
   ) {}
 
   @Post()
@@ -52,6 +60,31 @@ export class ProductController {
     try {
       const products = await this.getAllProducts.execute();
       return products.map((p) => ProductResponseDTO.fromDomain(p));
+    } catch (error) {
+      this.handleError(error);
+    }
+  }
+
+  @Get('low-stock')
+  async findLowStock(
+    @Query('threshold') threshold = '5',
+  ): Promise<ProductResponseDTO[]> {
+    try {
+      const stockThreshold = Number(threshold) || 5;
+      const products = await this.getLowStockProducts.execute(stockThreshold);
+      return products.map((p) => ProductResponseDTO.fromDomain(p));
+    } catch (error) {
+      this.handleError(error);
+    }
+  }
+
+  @Get('summary')
+  async summary(
+    @Query('threshold') threshold = '5',
+  ): Promise<InventorySummary> {
+    try {
+      const stockThreshold = Number(threshold) || 5;
+      return await this.getInventorySummary.execute(stockThreshold);
     } catch (error) {
       this.handleError(error);
     }

@@ -1,6 +1,8 @@
 import { TypeOrmModuleOptions } from '@nestjs/typeorm';
 import { ProductEntity } from '../../adapters/db/entities/ProductEntity';
 import { UserEntity } from '../../adapters/db/entities/UserEntity';
+import { OrderEntity } from '../../adapters/db/entities/OrderEntity';
+import { OrderItemEntity } from '../../adapters/db/entities/OrderItemEntity';
 
 export const databaseConfig = (): TypeOrmModuleOptions => ({
   type: 'postgres',
@@ -9,7 +11,7 @@ export const databaseConfig = (): TypeOrmModuleOptions => ({
   username: process.env.DB_USERNAME || 'postgres',
   password: process.env.DB_PASSWORD || 'postgres',
   database: process.env.DB_DATABASE || 'cleanarch_db',
-  entities: [ProductEntity, UserEntity],
+  entities: [ProductEntity, UserEntity, OrderEntity, OrderItemEntity],
   synchronize: true, // Set to false in production
   logging: process.env.NODE_ENV === 'development',
 });

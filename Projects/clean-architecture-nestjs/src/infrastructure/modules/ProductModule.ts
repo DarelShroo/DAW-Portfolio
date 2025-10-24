@@ -10,6 +10,8 @@ import { UpdateProduct } from '../../application/use-cases/UpdateProduct';
 import { DeleteProduct } from '../../application/use-cases/DeleteProduct';
 import { IncreaseStock } from '../../application/use-cases/IncreaseStock';
 import { DecreaseStock } from '../../application/use-cases/DecreaseStock';
+import { GetLowStockProducts } from '../../application/use-cases/GetLowStockProducts';
+import { GetInventorySummary } from '../../application/use-cases/GetInventorySummary';
 
 @Module({
   imports: [TypeOrmModule.forFeature([ProductEntity])],
@@ -26,6 +28,14 @@ import { DecreaseStock } from '../../application/use-cases/DecreaseStock';
     DeleteProduct,
     IncreaseStock,
     DecreaseStock,
+    GetLowStockProducts,
+    GetInventorySummary,
+  ],
+  exports: [
+    'IProductRepository',
+    TypeOrmModule,
+    GetLowStockProducts,
+    GetInventorySummary,
   ],
 })
 export class ProductModule {}

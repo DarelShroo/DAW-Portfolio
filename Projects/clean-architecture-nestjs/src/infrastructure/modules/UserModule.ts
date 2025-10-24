@@ -27,5 +27,6 @@ import { DeactivateUser } from '../../application/use-cases/DeactivateUser';
     ActivateUser,
     DeactivateUser,
   ],
+  exports: ['IUserRepository', TypeOrmModule],
 })
 export class UserModule {}
