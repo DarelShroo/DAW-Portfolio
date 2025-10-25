@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>SmartEconomat</title>
+    <link rel="stylesheet" href="css/template.css" />
+    <link rel="stylesheet" href="css/login.css">
+  </head>
+  <body>
+    <div class="containerTemplate">
+      <!-- HEADER -->
+      <header class="header">
+        <img src="image/logo.png" alt="logo" />
+        <h1 class="appName">SmartEconomat</h1>
+        <nav class="navHeader">
+          <ul>
+            <li><a href="#">Inicio</a></li>
+            <li><a href="#">Perfil</a></li>
+            <li><a href="#">Configuración</a></li>
+          </ul>
+        </nav>
+      </header>
+
+      <!-- MAIN -->
+      <main class="main">
+        <div class="loginContainer">
+          <form id="form" action="">
+            <div>
+              <label for="usuario">Usuario:</label>
+              <input type="text" id="usuario" placeholder="Escribe tu usuario" />
+            </div>
+            <div>
+              <label for="password">Contraseña:</label>
+              <input type="password" id="password" placeholder="Escribe el password" />
+            </div>
+            <div id="containerBtnLogin">
+              <button class="btnLogin">Iniciar Sesión</button>
+            </div>
+            <div class="registerPrompt">
+              <p>
+                ¿Aún no tienes cuenta?
+                <a href="registro.html" class="registerLink">Regístrate aquí</a>
+              </p>
+            </div>
+          </form>
+        </div>
+      </main>
+
+      <!-- FOOTER -->
+      <footer class="footer">
+        © 2025 SmartEconomat. Todos los derechos reservados.
+      </footer>
+    </div>
+  </body>
+</html>

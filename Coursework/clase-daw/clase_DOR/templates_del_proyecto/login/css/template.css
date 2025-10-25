@@ -1,0 +1,106 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap');
+
+:root {
+  /* 🎨 Colores principales */
+  --color-rojo-engranaje: #e34234;
+  --color-negro-tipografia: #1f1f1f;
+  --color-gris-escudo: #e5e8e3;
+  --color-blanco: #ffffff;
+  --color-verde-grisaceo: #a7b0a2;
+
+  /* Colores secundarios */
+  --color-gris-oscuro: #3b3b3b;
+  --color-rojo-oscuro: #b32e25;
+  --color-gris-claro: #f2f2f2;
+
+  /* Otros */
+  --color-fondo: var(--color-blanco);
+  --color-texto: var(--color-negro-tipografia);
+  --color-principal: var(--color-rojo-engranaje);
+  --color-secundario: var(--color-verde-grisaceo);
+  --color-hover: var(--color-rojo-oscuro);
+  --color-borde: var(--color-gris-escudo);
+}
+
+/* Reset general */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+
+/* Container Base con Grid */
+.containerTemplate {
+  display: grid;
+  grid-template-areas:
+    'header'
+    'main'
+    'footer';
+  grid-template-columns: 1fr; /* solo columna principal */
+  grid-template-rows: auto 1fr auto;
+  min-height: 100vh;
+  background-color: var(--color-fondo);
+  color: var(--color-texto);
+  overflow-x: hidden;
+}
+
+/* HEADER */
+.header {
+  grid-area: header;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background-color: var(--color-gris-claro);
+  padding: 0 2rem;
+}
+
+.header img {
+  width: clamp(80px, 15%, 160px);
+  height: auto;
+  object-fit: contain;
+}
+
+.appName {
+  font-size: clamp(1.6rem, 3vw, 2.5rem);
+  flex-grow: 1;
+  text-align: center;
+  color: var(--color-texto);
+}
+
+.navHeader ul {
+  list-style: none;
+  display: flex;
+  gap: 1.5rem;
+}
+
+.navHeader a {
+  text-decoration: none;
+  color: var(--color-texto);
+  font-weight: 600;
+}
+
+.navHeader a:hover {
+  color: var(--color-principal);
+}
+
+/* MAIN */
+.main {
+  grid-area: main;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  padding: 2rem;
+  min-height: auto; /* no forzar altura mínima */
+}
+
+/* FOOTER */
+.footer {
+  grid-area: footer;
+  background-color: var(--color-gris-claro);
+  padding: 1rem 2rem;
+  text-align: center;
+  color: var(--color-texto);
+  font-size: 0.9rem;
+}
