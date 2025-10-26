@@ -1,0 +1,13 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "Attach to Chromium",
+      "type": "chrome",
+      "request": "launch",
+      "url": "http://127.0.0.1:5500/clase-DEW/smart-economato_prototipe_v1.0/index.html",
+      "webRoot": "${workspaceFolder}",
+      "runtimeExecutable": "/usr/bin/chromium-browser",
+    }
+  ]
+}

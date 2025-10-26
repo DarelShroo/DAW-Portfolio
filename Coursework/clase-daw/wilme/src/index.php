@@ -6,7 +6,6 @@
     <title>Document</title>
 </head>
 <body>
-    <?php @include('db.php'); ?>
-    <?php @include('hello-world.php'); ?>
+    <?php @include('form_handler.php'); ?>
 </body>
 </html>

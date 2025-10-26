@@ -1,0 +1,79 @@
+:root {
+  --color-50: #fdfde7;
+  --color-100: #fbf9bc;
+  --color-200: #f8f591;
+  --color-300: #f5f066;
+  --color-400: #f2ec3a;
+  --color-500: #f0e818;
+  --color-600: #c5be0d;
+  --color-700: #99950a;
+  --color-800: #6e6b07;
+  --color-900: #434104;
+  --color-950: #181702;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background-color: var(--color-50);
+  margin: 0;
+  padding: 0;
+  display: flex;
+  justify-content: center;
+  height: 100vh;
+}
+
+.login-container {
+  background-color: var(--color-100);
+  padding: 40px;
+  border-radius: 8px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  width: 100%;
+  max-width: 400px;
+  text-align: center;
+}
+
+.login-container h1 {
+  color: var(--color-950);
+  margin-bottom: 20px;
+}
+
+.login-form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.login-form input {
+  padding: 10px;
+  border: 1px solid var(--color-950);
+  border-radius: 4px;
+  font-size: 16px;
+}
+
+.login-form button {
+  background-color: var(--color-300);
+  padding: 10px;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 16px;
+  color: var(--color-950);
+}
+
+.login-form button:hover {
+  background-color: var(--color-600);
+}
+
+.register-link {
+  margin-top: 20px;
+  font-size: 14px;
+}
+
+.register-link a {
+  color: #99950a;
+  text-decoration: none;
+}
+
+.register-link a:hover {
+  text-decoration: underline;
+}

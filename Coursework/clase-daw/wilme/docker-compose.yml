@@ -9,3 +9,13 @@ services:
       - "80:80"
     volumes:
       - ./src:/var/www/html
+    develop:
+      watch:
+        - action: sync
+          path: ./src
+          target: /var/www/html
+          ignore:
+            - node_modules/
+            - vendor/
+        - action: rebuild
+          path: php/Dockerfile
