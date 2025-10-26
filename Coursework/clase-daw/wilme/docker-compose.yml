@@ -6,13 +6,37 @@ services:
       context: .
       dockerfile: php/Dockerfile
     ports:
-      - "80:80"
+      - "81:80"
     volumes:
-      - ./src:/var/www/html
+      - ./app:/var/www/html
+    environment:
+      - FOLDER="app"
     develop:
       watch:
         - action: sync
-          path: ./src
+          path: ./${FOLDER}
+          target: /var/www/html
+          ignore:
+            - node_modules/
+            - vendor/
+        - action: rebuild
+          path: php/Dockerfile
+
+
+  json:
+    build:
+      context: .
+      dockerfile: php/Dockerfile
+    ports:
+      - "80:80"
+    volumes:
+      - ./json:/var/www/html
+    environment:
+      - FOLDER="json"
+    develop:
+      watch:
+        - action: sync
+          path: ./${FOLDER}
           target: /var/www/html
           ignore:
             - node_modules/
