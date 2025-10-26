@@ -1,11 +1,13 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="es">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>SmartEconomat</title>
+    <title>SmartEconomat - Login</title>
     <link rel="stylesheet" href="css/template.css" />
-    <link rel="stylesheet" href="css/login.css">
+    <link rel="stylesheet" href="css/login.css" />
+    <link rel="stylesheet" href="css/media-queries.css" />
+    <link rel="stylesheet" href="css/media-queries-login.css" />
   </head>
   <body>
     <div class="containerTemplate">
@@ -13,11 +15,20 @@
       <header class="header">
         <img src="image/logo.png" alt="logo" />
         <h1 class="appName">SmartEconomat</h1>
+
+        <!-- Botón hamburguesa -->
+        <button class="menu-toggle" aria-label="Abrir menú">
+          <span class="bar"></span>
+          <span class="bar"></span>
+          <span class="bar"></span>
+        </button>
+
+        <!-- NAV dentro del header -->
         <nav class="navHeader">
           <ul>
             <li><a href="#">Inicio</a></li>
-            <li><a href="#">Perfil</a></li>
-            <li><a href="#">Configuración</a></li>
+            <li id="profile"><a href="#">Perfil</a></li>
+            <li id="config"><a href="#">Configuración</a></li>
           </ul>
         </nav>
       </header>
@@ -28,14 +39,22 @@
           <form id="form" action="">
             <div>
               <label for="usuario">Usuario:</label>
-              <input type="text" id="usuario" placeholder="Escribe tu usuario" />
+              <input
+                type="text"
+                id="usuario"
+                placeholder="Escribe tu usuario"
+              />
             </div>
             <div>
               <label for="password">Contraseña:</label>
-              <input type="password" id="password" placeholder="Escribe el password" />
+              <input
+                type="password"
+                id="password"
+                placeholder="Escribe tu contraseña"
+              />
             </div>
             <div id="containerBtnLogin">
-              <button class="btnLogin">Iniciar Sesión</button>
+              <button type="submit" class="btnLogin">Iniciar Sesión</button>
             </div>
             <div class="registerPrompt">
               <p>
@@ -52,5 +71,7 @@
         © 2025 SmartEconomat. Todos los derechos reservados.
       </footer>
     </div>
+
+    <script src="./script/script.js"></script>
   </body>
 </html>

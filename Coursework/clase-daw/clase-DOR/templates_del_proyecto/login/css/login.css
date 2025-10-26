@@ -1,16 +1,24 @@
+#profile {
+  display: none;
+}
+
+#config {
+  display: none;
+}
+
 /* LOGIN */
 .loginContainer {
   display: flex;
   flex-direction: column;
   justify-content: center;
   align-items: center;
-  background-color: var(--color-secundario);
-  width: 90%;                /* ancho adaptativo */
-  max-width: 500px;          /* no exceder 500px */
+  background-color: var(--color-verde-grisaceo);
+  width: 90%;
+  max-width: 400px;
   padding: 2rem;
   border-radius: 10px;
-  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
-  box-sizing: border-box;    /* importante para padding */
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  box-sizing: border-box;
 }
 
 /* Form */
@@ -38,7 +46,7 @@
 /* Inputs */
 .loginContainer form div input {
   width: 100%;
-  padding: 8px 10px;
+  padding: 10px;
   border-radius: 5px;
   border: 1px solid var(--color-borde);
   background-color: var(--color-blanco);
@@ -80,7 +88,6 @@
   border: none;
   border-radius: 5px;
   transition: background-color 0.3s;
-  box-sizing: border-box;
 }
 
 #containerBtnLogin .btnLogin:hover {
@@ -106,5 +113,3 @@
 .registerPrompt .registerLink:hover {
   text-decoration: underline;
 }
-
-

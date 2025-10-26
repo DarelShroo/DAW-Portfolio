@@ -1,18 +1,27 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="es">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>SmartEconomat</title>
     <link rel="stylesheet" href="css/template.css" />
+    <link rel="stylesheet" href="css/media-queries.css" />
   </head>
   <body>
     <div class="containerTemplate">
-
       <!-- HEADER -->
       <header class="header">
         <img src="image/logo.png" alt="logo" />
         <h1 class="appName">SmartEconomat</h1>
+
+        <!-- Botón hamburguesa -->
+        <button class="menu-toggle" aria-label="Abrir menú">
+          <span class="bar"></span>
+          <span class="bar"></span>
+          <span class="bar"></span>
+        </button>
+
+        <!-- NAV dentro del header -->
         <nav class="navHeader">
           <ul>
             <li><a href="#">Inicio</a></li>
@@ -31,7 +40,8 @@
       <footer class="footer">
         © 2025 SmartEconomat. Todos los derechos reservados.
       </footer>
-
     </div>
+
+    <script src="./script/script.js"></script>
   </body>
 </html>
