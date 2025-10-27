@@ -1,42 +1,64 @@
 document.addEventListener('DOMContentLoaded', function () {
   const btn = document.querySelector('.submit-btn');
   const inputs = document.querySelectorAll('.user-data');
-  const form = document.querySelector('form');
+  const form = document.querySelector('#contactForm');
   const modal = document.getElementById('jsonModal');
   const jsonOutput = document.getElementById('jsonOutput');
   const closeModalBtn = document.getElementById('closeModal');
   const jsonButtonsContainer = document.getElementById('jsonButtons');
 
-  // Habilitar/deshabilitar botón
-  inputs.forEach((input) => {
-    input.addEventListener('input', () => {
-      const enable = Array.from(inputs).every(
-        (i) => i.value.trim().length >= 3
-      );
-      btn.disabled = !enable;
+  // Función para validar un email
+  const isValidEmail = (email) => {
+    const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+    return emailRegex.test(email);
+  };
 
-      btn.classList.toggle('activeBtn', enable);
-      btn.classList.toggle('disabledBtn', !enable);
+  // Validar todos los inputs y el checkbox
+  const validateForm = () => {
+    const isValid = Array.from(inputs).every((input) => {
+      if (input.type === 'checkbox') {
+        return input.checked;
+      }
+      if (input.type === 'email') {
+        return isValidEmail(input.value) && input.value.trim().length >= 3;
+      }
+      if (input.tagName === 'TEXTAREA') {
+        return input.value.trim().length >= 10;
+      }
+      if (input.type === 'text') {
+        const pattern = new RegExp(input.getAttribute('pattern'));
+        return pattern.test(input.value) && input.value.trim().length >= 2;
+      }
+      return false;
     });
+
+    btn.disabled = !isValid;
+    btn.classList.toggle('activeBtn', isValid);
+    btn.classList.toggle('disabledBtn', !isValid);
+  };
+
+  // Escuchar cambios en los inputs
+  inputs.forEach((input) => {
+    input.addEventListener('input', validateForm);
+    if (input.type === 'checkbox') {
+      input.addEventListener('change', validateForm);
+    }
   });
 
   // Enviar formulario y mostrar modal
   form.addEventListener('submit', async function (e) {
     e.preventDefault();
     const formData = new FormData(form);
-
     try {
       const res = await fetch('form_handler.php', {
         method: 'POST',
         body: formData,
       });
       const data = await res.json();
-
       if (!data.success) {
         alert('Errores: ' + JSON.stringify(data.errors, null, 2));
         return;
       }
-
       modal.style.display = 'block';
       renderJsonButtons(data.data);
     } catch (err) {
@@ -50,6 +72,7 @@ document.addEventListener('DOMContentLoaded', function () {
     form.reset();
     jsonOutput.textContent = '';
     jsonButtonsContainer.innerHTML = '';
+    validateForm();
   });
 
   window.addEventListener('click', (e) => {
@@ -58,6 +81,7 @@ document.addEventListener('DOMContentLoaded', function () {
       form.reset();
       jsonOutput.textContent = '';
       jsonButtonsContainer.innerHTML = '';
+      validateForm();
     }
   });
 
@@ -92,7 +116,6 @@ document.addEventListener('DOMContentLoaded', function () {
     };
 
     jsonButtonsContainer.innerHTML = '';
-
     for (const [key, value] of Object.entries(jsonTypes)) {
       const button = document.createElement('button');
       button.textContent = key;
