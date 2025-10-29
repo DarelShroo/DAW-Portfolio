@@ -78,5 +78,4 @@ echo json_encode(
     ],
     JSON_FLAGS
 );
-
 exit;
