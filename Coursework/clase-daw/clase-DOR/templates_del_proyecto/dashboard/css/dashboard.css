@@ -282,3 +282,116 @@
 .dashboard-section.active {
   display: block;
 }
+
+/* ============================
+   SECCIÓN PEDIDOS
+============================ */
+.form-pedido {
+  display: flex;
+  flex-direction: column;
+  gap: 1.2rem;
+  background-color: var(--color-gris-claro);
+  padding: 1.5rem;
+  border-radius: 10px;
+  border: 1px solid var(--color-borde);
+}
+
+.form-pedido label {
+  font-weight: 600;
+  color: var(--color-texto);
+}
+
+.campo-form input,
+.campo-form textarea,
+.input-producto,
+.input-cantidad,
+.input-unidad {
+  width: 100%;
+  border: 1px solid var(--color-borde);
+  border-radius: 8px;
+  padding: 0.6rem;
+  font-size: 0.9rem;
+}
+
+textarea {
+  resize: vertical;
+  min-height: 80px;
+}
+
+/* PRODUCTOS DEL PEDIDO */
+.productos-pedido {
+  border: 1px solid var(--color-borde);
+  border-radius: 8px;
+  padding: 1rem;
+  background-color: var(--color-blanco);
+}
+
+.producto-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  align-items: center;
+}
+
+.input-producto {
+  flex: 1 1 40%;
+}
+
+.input-cantidad {
+  width: 80px;
+  text-align: center;
+}
+
+.input-unidad {
+  width: 120px;
+}
+
+.btn-add-producto {
+  background-color: transparent;
+  color: var(--color-principal);
+  border: 1px solid var(--color-principal);
+  border-radius: 8px;
+  padding: 0.5rem 1rem;
+  cursor: pointer;
+  font-weight: 600;
+  transition: all 0.3s;
+}
+
+.btn-add-producto:hover {
+  background-color: var(--color-principal);
+  color: var(--color-blanco);
+}
+
+.btn-submit-pedido {
+  background-color: var(--color-principal);
+  color: var(--color-blanco);
+  border: none;
+  border-radius: 10px;
+  padding: 0.8rem 1.5rem;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  align-self: center;
+  transition: background-color 0.3s;
+}
+
+.btn-submit-pedido:hover {
+  background-color: var(--color-hover);
+}
+
+
+/* Ajustes para la sección Recetas */
+#recetas .activitySection ul li {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0.8rem 0;
+}
+
+#recetas .activitySection ul li .accion {
+  margin-left: 0.5rem;
+}
+
+#recetas .activitySection ul li:last-child {
+  border-bottom: none;
+}

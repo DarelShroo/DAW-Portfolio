@@ -70,4 +70,13 @@ document.addEventListener('DOMContentLoaded', () => {
       }
     });
   }
+
+  const btnNuevaReceta = document.getElementById('btnNuevaReceta');
+  if (btnNuevaReceta && modal) {
+    btnNuevaReceta.addEventListener('click', () => {
+      modal.style.display = 'flex';
+      // Optionally set modal content for adding a recipe
+      document.querySelector('.modal-content h3').textContent = 'Añadir Receta';
+    });
+  }
 });
