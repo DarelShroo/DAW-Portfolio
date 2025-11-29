@@ -1,0 +1,62 @@
+{
+    "products": [
+        {
+            "id": 1,
+            "name": "Laptop",
+            "price": 999.99,
+            "category": "Electronics"
+        },
+        {
+            "id": 2,
+            "name": "Mouse",
+            "price": 25.50,
+            "category": "Electronics"
+        },
+        {
+            "id": 3,
+            "name": "Keyboard",
+            "price": 45.00,
+            "category": "Electronics"
+        }
+    ],
+    "warehouse": [
+        {
+            "id": 1,
+            "productId": 1,
+            "quantity": 50,
+            "location": "A1"
+        },
+        {
+            "id": 2,
+            "productId": 2,
+            "quantity": 200,
+            "location": "A2"
+        },
+        {
+            "id": 3,
+            "productId": 3,
+            "quantity": 100,
+            "location": "B1"
+        }
+    ],
+    "users": [
+        {
+            "id": 1,
+            "username": "admin",
+            "email": "admin@example.com",
+            "role": "admin"
+        },
+        {
+            "id": 2,
+            "username": "user1",
+            "email": "user1@example.com",
+            "role": "user"
+        },
+        {
+            "id": 3,
+            "username": "user2",
+            "email": "user2@example.com",
+            "role": "user"
+        }
+    ]
+}

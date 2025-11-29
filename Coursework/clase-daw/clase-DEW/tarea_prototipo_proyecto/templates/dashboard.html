@@ -1,0 +1,181 @@
+      <main class="mainDashboard">
+        <!-- SIDEBAR -->
+        <aside class="sidebar">
+          <ul>
+            <li class="active">
+              <a href="#" data-target="dashboard">📊 Dashboard</a>
+            </li>
+            <li><a href="#" data-target="productos">📦 Productos</a></li>
+            <li><a href="#" data-target="pedidos">🧾 Pedidos</a></li>
+            <li><a href="#" data-target="recetas">🍽️ Recetas</a></li>
+            <li><a href="#" data-target="inventario">📚 Inventario</a></li>
+            <li><a href="#" data-target="proveedores">🚚 Proveedores</a></li>
+            <li><a href="#" data-target="perfil">👤 Perfil</a></li>
+          </ul>
+        </aside>
+        <!-- CONTENIDO -->
+        <section id="contentArea" class="contentArea">
+          <!-- DASHBOARD -->
+          <div id="dashboard" class="dashboard-section active">
+            <h2>Dashboard</h2>
+            <div class="cardsContainer">
+              <div class="card">
+                <h3>Productos Totales</h3>
+                <p>150</p>
+              </div>
+              <div class="card">
+                <h3>Recetas Totales</h3>
+                <p>45</p>
+              </div>
+              <div class="card">
+                <h3>Pedidos Pendientes</h3>
+                <p>12</p>
+              </div>
+            </div>
+            <div class="activitySection">
+              <h3>Actividad Reciente</h3>
+              <ul>
+                <li>
+                  2025-10-01 | Añadió receta “Pasta Carbonara” | Juan Pérez
+                </li>
+                <li>2025-10-05 | Actualizó inventario “Harina” | Juan Pérez</li>
+                <li>2025-10-07 | Creó pedido #1234 | Ana Gómez</li>
+              </ul>
+            </div>
+          </div>
+          <!-- PRODUCTOS (OCULTO POR DEFECTO) -->
+          <div id="productos" class="dashboard-section">
+            <h2>Productos</h2>
+            <div class="productos-header">
+              <input
+                type="text"
+                id="buscarProducto"
+                placeholder="Buscar productos..."
+                class="input-buscar"
+              />
+              <button id="btnNuevoProducto" class="btn-primary">
+                Añadir Producto
+              </button>
+            </div>
+            <table class="tabla-productos">
+              <thead>
+                <tr>
+                  <th>Nombre</th>
+                  <th>Código de Barras</th>
+                  <th>Cantidad</th>
+                  <th>Unidad</th>
+                  <th>Precio</th>
+                  <th>Acciones</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>Harina</td>
+                  <td>123456789</td>
+                  <td>50</td>
+                  <td>kg</td>
+                  <td>1.50 €</td>
+                  <td>
+                    <button class="accion editar">Editar</button>
+                    <button class="accion eliminar">Eliminar</button>
+                  </td>
+                </tr>
+                <tr>
+                  <td>Aceite</td>
+                  <td>987654321</td>
+                  <td>20</td>
+                  <td>L</td>
+                  <td>2.00 €</td>
+                  <td>
+                    <button class="accion editar">Editar</button>
+                    <button class="accion eliminar">Eliminar</button>
+                  </td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <!-- PEDIDOS (OCULTO POR DEFECTO) -->
+          <div id="pedidos" class="dashboard-section">
+            <h2>Pedidos</h2>
+            <form id="formPedido" class="form-pedido">
+              <div class="campo-form">
+                <label for="fechaEntrega">Fecha Entrega *</label>
+                <input
+                  type="date"
+                  id="fechaEntrega"
+                  name="fechaEntrega"
+                  required
+                />
+              </div>
+              <div class="campo-form">
+                <label for="observaciones">Observaciones</label>
+                <textarea
+                  id="observaciones"
+                  name="observaciones"
+                  placeholder="Notas adicionales para el pedido..."
+                ></textarea>
+              </div>
+              <h3>Productos del Pedido</h3>
+              <div class="productos-pedido">
+                <div class="producto-row">
+                  <input
+                    type="text"
+                    placeholder="Seleccionar producto..."
+                    class="input-producto"
+                  />
+                  <input
+                    type="number"
+                    min="1"
+                    value="1"
+                    class="input-cantidad"
+                  />
+                  <select class="input-unidad">
+                    <option value="">Unidad</option>
+                    <option value="KG">KG</option>
+                    <option value="LT">LT</option>
+                    <option value="G">G</option>
+                    <option value="UNIDAD">UNIDAD</option>
+                  </select>
+                  <button type="button" class="btn-add-producto">
+                    + Añadir Producto
+                  </button>
+                </div>
+              </div>
+            </form>
+          </div>
+          <!-- RECETAS (OCULTO POR DEFECTO) -->
+          <div id="recetas" class="dashboard-section">
+            <h2>Recetas</h2>
+            <div class="productos-header">
+              <input
+                type="text"
+                id="buscarReceta"
+                placeholder="Buscar recetas..."
+                class="input-buscar"
+              />
+              <button id="btnNuevaReceta" class="btn-primary">
+                Añadir Receta
+              </button>
+            </div>
+            <div class="activitySection">
+              <ul>
+                <li>
+                  Pasta Carbonara | Pasta, Huevos, Panceta | 30 min | Fácil |
+                  <button class="accion editar">Editar</button> /
+                  <button class="accion eliminar">Eliminar</button>
+                </li>
+                <li>
+                  Tiramisú | Café, Mascarpone, Bizcochos | 45 min | Media |
+                  <button class="accion editar">Editar</button> /
+                  <button class="accion eliminar">Eliminar</button>
+                </li>
+              </ul>
+            </div>
+            <div class="paginacion">
+              <a href="#" class="disabled">&lt; Anterior</a>
+              <span>1 | 2 | 3</span>
+              <a href="#">Siguiente &gt;</a>
+            </div>
+          </div>
+        </section>
+      </main>
