@@ -1,0 +1,45 @@
+version: "3.9"
+
+services:
+  app:
+    build:
+      context: .
+      dockerfile: php/Dockerfile
+    ports:
+      - "81:80"
+    volumes:
+      - ./app:/var/www/html
+    environment:
+      - FOLDER="app"
+    develop:
+      watch:
+        - action: sync
+          path: ./${FOLDER}
+          target: /var/www/html
+          ignore:
+            - node_modules/
+            - vendor/
+        - action: rebuild
+          path: php/Dockerfile
+
+
+  json:
+    build:
+      context: .
+      dockerfile: php/Dockerfile
+    ports:
+      - "80:80"
+    volumes:
+      - ./json:/var/www/html
+    environment:
+      - FOLDER="json"
+    develop:
+      watch:
+        - action: sync
+          path: ./${FOLDER}
+          target: /var/www/html
+          ignore:
+            - node_modules/
+            - vendor/
+        - action: rebuild
+          path: php/Dockerfile

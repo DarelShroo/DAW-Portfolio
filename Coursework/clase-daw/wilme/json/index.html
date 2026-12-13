@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulario de contacto</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <form id="contactForm" action="form_handler.php" method="post">
+        <label for="nombre">Nombre</label>
+        <input
+            type="text"
+            id="nombre"
+            name="nombre"
+            placeholder="Tu nombre completo"
+            required
+            minlength="2"
+            pattern="^[A-Za-zÁÉÍÓÚáéíóúÑñÜü\\s]+$"
+            class="user-data"
+        >
+        <label for="email">Correo electrónico</label>
+        <input
+            type="email"
+            id="email"
+            name="email"
+            placeholder="nombre@dominio.com"
+            required
+            class="user-data"
+        >
+        <label for="mensaje">Mensaje</label>
+        <textarea
+            id="mensaje"
+            name="mensaje"
+            placeholder="Cuéntame un poco más..."
+            required
+            minlength="10"
+            class="user-data"
+        ></textarea>
+        <div>
+            <input type="checkbox" id="accept_terms" name="accept_terms" class="user-data">
+            <label for="accept_terms">Acepto los términos y condiciones</label>
+        </div>
+        <button class="submit-btn" type="submit" disabled>Enviar</button>
+    </form>
+
+    <!-- Modal -->
+    <div id="jsonModal" class="modal">
+        <div class="modal-content">
+            <h2>Selecciona un tipo de JSON</h2>
+            <div id="jsonButtons"></div>
+            <h3>Resultado JSON:</h3>
+            <pre id="jsonOutput"></pre>
+            <button id="closeModal">Cerrar</button>
+        </div>
+    </div>
+
+    <script defer src="script.js"></script>
+</body>
+</html>

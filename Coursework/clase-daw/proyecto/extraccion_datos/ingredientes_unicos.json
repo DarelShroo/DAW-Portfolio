@@ -1,0 +1,10264 @@
+[
+  {
+    "nombre": "abadejo filete congelado",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "4,90"
+=======
+    "precio_unidad": "4,90"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "abadejo filete congelado piel",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "3,15"
+=======
+    "precio_unidad": "3,15"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "abadejo filete congelado prem",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "5,20"
+=======
+    "precio_unidad": "5,20"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "abadejo fresco",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "10,50"
+=======
+    "precio_unidad": "10,50"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "aceite de trufa",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "3,60"
+=======
+    "precio_unidad": "3,60"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "aceite freidoras",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "1,01"
+=======
+    "precio_unidad": "1,01"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "aceite girasol",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "1,04"
+=======
+    "precio_unidad": "1,04"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "aceite oliva virgen extra",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "3,81"
+=======
+    "precio_unidad": "3,81"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "aceite oliva virgen extra",
+    "unidad": "unidad",
+<<<<<<< HEAD
+    "precio": "0,22"
+=======
+    "precio_unidad": "0,22"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "aceite ove 0,4 º",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "3,23"
+=======
+    "precio_unidad": "3,23"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "aceituna negra con hueso",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "2,00"
+=======
+    "precio_unidad": "2,00"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "aceituna negra sin hueso",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "3,06"
+=======
+    "precio_unidad": "3,06"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "aceituna rellena",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "2,34"
+=======
+    "precio_unidad": "2,34"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "aceituna verde con hueso",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "1,85"
+=======
+    "precio_unidad": "1,85"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "aceituna verde sin hueso",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "3,42"
+=======
+    "precio_unidad": "3,42"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "acelgas",
+    "unidad": "unidad",
+<<<<<<< HEAD
+    "precio": "0,30"
+=======
+    "precio_unidad": "0,30"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "actimel",
+    "unidad": "unidad",
+<<<<<<< HEAD
+    "precio": "0,26"
+=======
+    "precio_unidad": "0,26"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "agar agar",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "63,07"
+=======
+    "precio_unidad": "63,07"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "agua 1/2 gas fuente alta",
+    "unidad": "unidad",
+<<<<<<< HEAD
+    "precio": "0,09"
+=======
+    "precio_unidad": "0,09"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "agua 1/2 sin gas fuente alta",
+    "unidad": "unidad",
+<<<<<<< HEAD
+    "precio": "0,09"
+=======
+    "precio_unidad": "0,09"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "agua apollinaris 100cl",
+    "unidad": "unidad",
+<<<<<<< HEAD
+    "precio": "0,99"
+=======
+    "precio_unidad": "0,99"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "agua cristal 75cl",
+    "unidad": "unidad",
+<<<<<<< HEAD
+    "precio": "0,17"
+=======
+    "precio_unidad": "0,17"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "agua de azahar",
+    "unidad": "l",
+<<<<<<< HEAD
+    "precio": "5,04"
+=======
+    "precio_unidad": "5,04"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "agua de rosas",
+    "unidad": "l",
+<<<<<<< HEAD
+    "precio": "28,80"
+=======
+    "precio_unidad": "28,80"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "agua firgas 75cl. gas",
+    "unidad": "unidad",
+<<<<<<< HEAD
+    "precio": "0,20"
+=======
+    "precio_unidad": "0,20"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "agua lt. garrafa",
+    "unidad": "l",
+<<<<<<< HEAD
+    "precio": "0,13"
+=======
+    "precio_unidad": "0,13"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "agua pet 1.5 lt",
+    "unidad": "unidad",
+<<<<<<< HEAD
+    "precio": "0,30"
+=======
+    "precio_unidad": "0,30"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "agua pet 50cl",
+    "unidad": "unidad",
+<<<<<<< HEAD
+    "precio": "0,17"
+=======
+    "precio_unidad": "0,17"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "aguacate",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "4,35"
+=======
+    "precio_unidad": "4,35"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "aguja de res",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "6,53"
+=======
+    "precio_unidad": "6,53"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "ajo deshidratado",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "4,66"
+=======
+    "precio_unidad": "4,66"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "ajonjolí",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "14,14"
+=======
+    "precio_unidad": "14,14"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "ajos granel",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "2,70"
+=======
+    "precio_unidad": "2,70"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "ajos tiernos",
+    "unidad": "unidad",
+<<<<<<< HEAD
+    "precio": "2,00"
+=======
+    "precio_unidad": "2,00"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "ají",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "10,71"
+=======
+    "precio_unidad": "10,71"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "alaska neutro",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "9,65"
+=======
+    "precio_unidad": "9,65"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "albahaca",
+    "unidad": "manojo",
+<<<<<<< HEAD
+    "precio": "0,70"
+=======
+    "precio_unidad": "0,70"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "albaricoque",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "2,30"
+=======
+    "precio_unidad": "2,30"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "albumina(huevo en polvo)",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "13,00"
+=======
+    "precio_unidad": "13,00"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "alcachofa",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "2,80"
+=======
+    "precio_unidad": "2,80"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "alcachofa congelado.",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "2,81"
+=======
+    "precio_unidad": "2,81"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "alcachofa conserva",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "2,35"
+=======
+    "precio_unidad": "2,35"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "alcaparra",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "8,84"
+=======
+    "precio_unidad": "8,84"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "alfonsinos fresco",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "9,50"
+=======
+    "precio_unidad": "9,50"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "alginato sodico",
+    "unidad": "lata",
+<<<<<<< HEAD
+    "precio": "23,10"
+=======
+    "precio_unidad": "23,10"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "almeja japonica fresca",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "11,00"
+=======
+    "precio_unidad": "11,00"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "almejas congelado",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "2,50"
+=======
+    "precio_unidad": "2,50"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "almejas finas fresca",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "11,00"
+=======
+    "precio_unidad": "11,00"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "almendra cruda con\\ piel",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "8,49"
+=======
+    "precio_unidad": "8,49"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "almendra crudasin\\ piel",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "9,41"
+=======
+    "precio_unidad": "9,41"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "almendra fileteada",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "15,48"
+=======
+    "precio_unidad": "15,48"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "almendra frita salada",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "9,52"
+=======
+    "precio_unidad": "9,52"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "almendra grano",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "14,52"
+=======
+    "precio_unidad": "14,52"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "almendra harina",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "14,12"
+=======
+    "precio_unidad": "14,12"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "almendra palito",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "10,42"
+=======
+    "precio_unidad": "10,42"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "almendra tostada con piel",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "7,11"
+=======
+    "precio_unidad": "7,11"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "almogrote",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "14,26"
+=======
+    "precio_unidad": "14,26"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "altramuces/chochos",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "3,15"
+=======
+    "precio_unidad": "3,15"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "alubia blanca",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "1,90"
+=======
+    "precio_unidad": "1,90"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "alubia congelado.",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "2,22"
+=======
+    "precio_unidad": "2,22"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "alubia de tolosa",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "15,98"
+=======
+    "precio_unidad": "15,98"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "alubia grande",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "2,58"
+=======
+    "precio_unidad": "2,58"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "alubia negra",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "1,54"
+=======
+    "precio_unidad": "1,54"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "alubia pinta",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "1,95"
+=======
+    "precio_unidad": "1,95"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "alubia roja",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "1,78"
+=======
+    "precio_unidad": "1,78"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "amapola azul",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "2,26"
+=======
+    "precio_unidad": "2,26"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "ambrosías",
+    "unidad": "unidad",
+<<<<<<< HEAD
+    "precio": "0,16"
+=======
+    "precio_unidad": "0,16"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "anacardo",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "9,38"
+=======
+    "precio_unidad": "9,38"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "anchoas conserva",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "44,28"
+=======
+    "precio_unidad": "44,28"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "angulas",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "20,00"
+=======
+    "precio_unidad": "20,00"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "anticristalizante",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "34,48"
+=======
+    "precio_unidad": "34,48"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "anís en grano",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "7,12"
+=======
+    "precio_unidad": "7,12"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "anís estrellado",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "22,50"
+=======
+    "precio_unidad": "22,50"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "apio blanco",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "1,15"
+=======
+    "precio_unidad": "1,15"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "apio verde",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "1,50"
+=======
+    "precio_unidad": "1,50"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "arroz arboreo",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "3,13"
+=======
+    "precio_unidad": "3,13"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "arroz basmati",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "2,65"
+=======
+    "precio_unidad": "2,65"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "arroz bomba",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "2,80"
+=======
+    "precio_unidad": "2,80"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "arroz grano corto",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "0,68"
+=======
+    "precio_unidad": "0,68"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "arroz grano largo",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "1,03"
+=======
+    "precio_unidad": "1,03"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "arroz inflado",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "1,89"
+=======
+    "precio_unidad": "1,89"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "arroz integral",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "1,55"
+=======
+    "precio_unidad": "1,55"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "arroz jazmin",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "1,50"
+=======
+    "precio_unidad": "1,50"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "arroz salvaje",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "5,64"
+=======
+    "precio_unidad": "5,64"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "arroz suchi",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "2,82"
+=======
+    "precio_unidad": "2,82"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "arroz vaporizado",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "0,75"
+=======
+    "precio_unidad": "0,75"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "artículos celiacos",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "1,66"
+=======
+    "precio_unidad": "1,66"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "arándanos",
+    "unidad": "paquete",
+<<<<<<< HEAD
+    "precio": "5,95"
+=======
+    "precio_unidad": "5,95"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "arándanos congelado.",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "2,73"
+=======
+    "precio_unidad": "2,73"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "atún aceite",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "4,65"
+=======
+    "precio_unidad": "4,65"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "atún congelado",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "4,85"
+=======
+    "precio_unidad": "4,85"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "atún escabeche",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "4,88"
+=======
+    "precio_unidad": "4,88"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "atún fresco",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "9,25"
+=======
+    "precio_unidad": "9,25"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "atún lomo congelado",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "4,30"
+=======
+    "precio_unidad": "4,30"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "atún lomo fresco",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "6,50"
+=======
+    "precio_unidad": "6,50"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "atún lomo rojo fresco",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "21,15"
+=======
+    "precio_unidad": "21,15"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "atún migas aceite",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "4,65"
+=======
+    "precio_unidad": "4,65"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "avellana tostada",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "7,33"
+=======
+    "precio_unidad": "7,33"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "avena en copos",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "1,19"
+=======
+    "precio_unidad": "1,19"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "azafrán",
+    "unidad": "sobre",
+<<<<<<< HEAD
+    "precio": "0,26"
+=======
+    "precio_unidad": "0,26"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "azúcar blanca terron",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "1,98"
+=======
+    "precio_unidad": "1,98"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "azúcar comun",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "0,47"
+=======
+    "precio_unidad": "0,47"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "azúcar de palma",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "4,73"
+=======
+    "precio_unidad": "4,73"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "azúcar estuchada",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "1,05"
+=======
+    "precio_unidad": "1,05"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "azúcar fondant",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "26,00"
+=======
+    "precio_unidad": "26,00"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "azúcar glasé",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "1,03"
+=======
+    "precio_unidad": "1,03"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "azúcar insoluble",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "2,28"
+=======
+    "precio_unidad": "2,28"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "azúcar invertida",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "4,47"
+=======
+    "precio_unidad": "4,47"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "azúcar morena",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "3,57"
+=======
+    "precio_unidad": "3,57"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "azúcar morena estuchada",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "2,94"
+=======
+    "precio_unidad": "2,94"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "babilla ternera",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "7,19"
+=======
+    "precio_unidad": "7,19"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "bacalao fresco",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "7,54"
+=======
+    "precio_unidad": "7,54"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "bacalao lomo",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "4,25"
+=======
+    "precio_unidad": "4,25"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "bacalao lomo desalado",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "4,50"
+=======
+    "precio_unidad": "4,50"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "bacalao lomo extra",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "7,85"
+=======
+    "precio_unidad": "7,85"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "bacalao piel congelado",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "9,75"
+=======
+    "precio_unidad": "9,75"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "bacalao salado",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "10,50"
+=======
+    "precio_unidad": "10,50"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "bacon ahumado",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "3,05"
+=======
+    "precio_unidad": "3,05"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "banderillas",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "3,30"
+=======
+    "precio_unidad": "3,30"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "barquillo",
+    "unidad": "paquete",
+<<<<<<< HEAD
+    "precio": "1,73"
+=======
+    "precio_unidad": "1,73"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "barritas chocolate",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "18,00"
+=======
+    "precio_unidad": "18,00"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "base hojaldre",
+    "unidad": "unidad",
+<<<<<<< HEAD
+    "precio": "4,79"
+=======
+    "precio_unidad": "4,79"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "base para helado",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "10,30"
+=======
+    "precio_unidad": "10,30"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "base para pizza congelada",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "17,50"
+=======
+    "precio_unidad": "17,50"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "batata",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "1,59"
+=======
+    "precio_unidad": "1,59"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "batavia",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "1,20"
+=======
+    "precio_unidad": "1,20"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "batavia roja",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "0,90"
+=======
+    "precio_unidad": "0,90"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "batido cacao",
+    "unidad": "unidad",
+<<<<<<< HEAD
+    "precio": "0,85"
+=======
+    "precio_unidad": "0,85"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "berberecho conserva",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "17,73"
+=======
+    "precio_unidad": "17,73"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "berenjenas",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "1,60"
+=======
+    "precio_unidad": "1,60"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "berros",
+    "unidad": "unidad",
+<<<<<<< HEAD
+    "precio": "0,75"
+=======
+    "precio_unidad": "0,75"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "bienex caramelo en polvo",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "5,98"
+=======
+    "precio_unidad": "5,98"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "bienmesabe",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "8,92"
+=======
+    "precio_unidad": "8,92"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "bife congelado. entrecot/person",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "6,95"
+=======
+    "precio_unidad": "6,95"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "bife congeladoentrecot/restau",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "6,20"
+=======
+    "precio_unidad": "6,20"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "bife fresco entrecot",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "10,50"
+=======
+    "precio_unidad": "10,50"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "bife refrig. entrecot",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "8,95"
+=======
+    "precio_unidad": "8,95"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "bife ternera lechal",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "18,49"
+=======
+    "precio_unidad": "18,49"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "bistec pepitos",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "5,80"
+=======
+    "precio_unidad": "5,80"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "bogavante congelado.",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "14,50"
+=======
+    "precio_unidad": "14,50"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "bogavante fresco",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "19,20"
+=======
+    "precio_unidad": "19,20"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "bola-tapa ternera",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "5,25"
+=======
+    "precio_unidad": "5,25"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "boletus edulis",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "11,26"
+=======
+    "precio_unidad": "11,26"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "boletus edulis",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "12,19"
+=======
+    "precio_unidad": "12,19"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "boletus edulis deshidratado",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "48,29"
+=======
+    "precio_unidad": "48,29"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "bollería variada",
+    "unidad": "unidad",
+<<<<<<< HEAD
+    "precio": "0,10"
+=======
+    "precio_unidad": "0,10"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "bombones",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "24,75"
+=======
+    "precio_unidad": "24,75"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "bonito aceite",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "9,00"
+=======
+    "precio_unidad": "9,00"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "bonito fresco",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "2,95"
+=======
+    "precio_unidad": "2,95"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "bonito lomo congelado",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "7,50"
+=======
+    "precio_unidad": "7,50"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "bonito migas",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "6,51"
+=======
+    "precio_unidad": "6,51"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "bonito seco laminas",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "150,00"
+=======
+    "precio_unidad": "150,00"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "boquerón fresco",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "8,00"
+=======
+    "precio_unidad": "8,00"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "boquerón vinagre",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "21,62"
+=======
+    "precio_unidad": "21,62"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "bovril",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "24,38"
+=======
+    "precio_unidad": "24,38"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "brevas",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "4,80"
+=======
+    "precio_unidad": "4,80"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "brotes alfalfa",
+    "unidad": "paquete",
+<<<<<<< HEAD
+    "precio": "1,75"
+=======
+    "precio_unidad": "1,75"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "brotes bandeja",
+    "unidad": "unidad",
+<<<<<<< HEAD
+    "precio": "1,00"
+=======
+    "precio_unidad": "1,00"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "brotes de soja",
+    "unidad": "paquete",
+<<<<<<< HEAD
+    "precio": "1,85"
+=======
+    "precio_unidad": "1,85"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "brownie chocolate",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "12,33"
+=======
+    "precio_unidad": "12,33"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "brownies preparados",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "4,45"
+=======
+    "precio_unidad": "4,45"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "brócoli",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "3,80"
+=======
+    "precio_unidad": "3,80"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "brócoli",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "1,00"
+=======
+    "precio_unidad": "1,00"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "brócoli congelado.",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "1,44"
+=======
+    "precio_unidad": "1,44"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "bubango",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "1,85"
+=======
+    "precio_unidad": "1,85"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "buei congelado",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "5,75"
+=======
+    "precio_unidad": "5,75"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "burro congelado",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "1,95"
+=======
+    "precio_unidad": "1,95"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "burro fresco",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "7,50"
+=======
+    "precio_unidad": "7,50"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "butifarra",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "13,48"
+=======
+    "precio_unidad": "13,48"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "búsgado bigaro",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "11,90"
+=======
+    "precio_unidad": "11,90"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "caballa ahumada",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "10,00"
+=======
+    "precio_unidad": "10,00"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "caballa conserva",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "8,76"
+=======
+    "precio_unidad": "8,76"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "caballa fresco",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "2,64"
+=======
+    "precio_unidad": "2,64"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "cabello de angel",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "1,64"
+=======
+    "precio_unidad": "1,64"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "cabeza de cerdo",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "2,50"
+=======
+    "precio_unidad": "2,50"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "cabeza de pescado fresco",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "4,50"
+=======
+    "precio_unidad": "4,50"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "cabra fresca",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "4,25"
+=======
+    "precio_unidad": "4,25"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "cabrilla fresco",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "12,00"
+=======
+    "precio_unidad": "12,00"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "cabrito fresco",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "12,49"
+=======
+    "precio_unidad": "12,49"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "cacahuete frito",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "2,59"
+=======
+    "precio_unidad": "2,59"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "cacao instantaneo",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "1,64"
+=======
+    "precio_unidad": "1,64"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "cacao polvo",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "8,84"
+=======
+    "precio_unidad": "8,84"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "cacao sobre instantaneo",
+    "unidad": "unidad",
+<<<<<<< HEAD
+    "precio": "0,22"
+=======
+    "precio_unidad": "0,22"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "cacao sobre sin gluten",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "0,39"
+=======
+    "precio_unidad": "0,39"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "café descafeinado",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "8,64"
+=======
+    "precio_unidad": "8,64"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "café descafeinado grano",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "9,06"
+=======
+    "precio_unidad": "9,06"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "café grano marcilla",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "7,58"
+=======
+    "precio_unidad": "7,58"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "calabacín",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "0,95"
+=======
+    "precio_unidad": "0,95"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "calabaza",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "0,57"
+=======
+    "precio_unidad": "0,57"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "calamar aros congelado",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "10,90"
+=======
+    "precio_unidad": "10,90"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "calamar chipiron fresco",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "4,00"
+=======
+    "precio_unidad": "4,00"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "calamar chipiron limpio",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "4,95"
+=======
+    "precio_unidad": "4,95"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "calamar romana",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "2,99"
+=======
+    "precio_unidad": "2,99"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "calamar tubo",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "14,90"
+=======
+    "precio_unidad": "14,90"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "caldo de carne",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "5,07"
+=======
+    "precio_unidad": "5,07"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "caldo de pollo",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "5,36"
+=======
+    "precio_unidad": "5,36"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "callos",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "5,95"
+=======
+    "precio_unidad": "5,95"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "callos congelado.",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "2,39"
+=======
+    "precio_unidad": "2,39"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "camarón",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "13,00"
+=======
+    "precio_unidad": "13,00"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "canela en polvo",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "8,77"
+=======
+    "precio_unidad": "8,77"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "canela en rama",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "20,64"
+=======
+    "precio_unidad": "20,64"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "canelones",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "0,22"
+=======
+    "precio_unidad": "0,22"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "canelones rellenos fresco",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "5,90"
+=======
+    "precio_unidad": "5,90"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "cangrejo mar",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "11,00"
+=======
+    "precio_unidad": "11,00"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "cangrejo rio fresco",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "9,95"
+=======
+    "precio_unidad": "9,95"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "canutillo chocolate",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "17,77"
+=======
+    "precio_unidad": "17,77"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "canónigos",
+    "unidad": "unidad",
+<<<<<<< HEAD
+    "precio": "2,50"
+=======
+    "precio_unidad": "2,50"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "caqui",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "3,00"
+=======
+    "precio_unidad": "3,00"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "carabineros",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "56,00"
+=======
+    "precio_unidad": "56,00"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "caramelo cristal",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "4,36"
+=======
+    "precio_unidad": "4,36"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "cardamomo",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "37,50"
+=======
+    "precio_unidad": "37,50"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "cardos",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "2,78"
+=======
+    "precio_unidad": "2,78"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "cardos conserva",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "1,28"
+=======
+    "precio_unidad": "1,28"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "carga gas sifon",
+    "unidad": "lata",
+<<<<<<< HEAD
+    "precio": "0,52"
+=======
+    "precio_unidad": "0,52"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "carne centollo txangur",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "40,98"
+=======
+    "precio_unidad": "40,98"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "carne cerdo molida",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "5,88"
+=======
+    "precio_unidad": "5,88"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "carne molida congelado.",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "3,60"
+=======
+    "precio_unidad": "3,60"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "carne molida fresc.",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "5,20"
+=======
+    "precio_unidad": "5,20"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "carne puchero",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "3,60"
+=======
+    "precio_unidad": "3,60"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "carne vieira",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "10,40"
+=======
+    "precio_unidad": "10,40"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "carrillera 5ª\\ gama",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "6,78"
+=======
+    "precio_unidad": "6,78"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "carrillera iberica congelado.",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "9,45"
+=======
+    "precio_unidad": "9,45"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "carrillera ternera",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "7,35"
+=======
+    "precio_unidad": "7,35"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "carrilleras cerdo fresc.",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "9,45"
+=======
+    "precio_unidad": "9,45"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "carré cordero congelado.",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "8,95"
+=======
+    "precio_unidad": "8,95"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "carré cordero fresc.",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "11,00"
+=======
+    "precio_unidad": "11,00"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "carré cordero lechal congelado.",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "15,00"
+=======
+    "precio_unidad": "15,00"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "castanas",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "3,81"
+=======
+    "precio_unidad": "3,81"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "castaña de agua",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "1,50"
+=======
+    "precio_unidad": "1,50"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "castaña pelada congelada",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "9,37"
+=======
+    "precio_unidad": "9,37"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "cayena entera",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "7,95"
+=======
+    "precio_unidad": "7,95"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "cebolla blanca",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "0,76"
+=======
+    "precio_unidad": "0,76"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "cebolla deshidratada",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "4,01"
+=======
+    "precio_unidad": "4,01"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "cebolla roja",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "1,25"
+=======
+    "precio_unidad": "1,25"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "cebolletas",
+    "unidad": "unidad",
+<<<<<<< HEAD
+    "precio": "2,50"
+=======
+    "precio_unidad": "2,50"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "cebollino",
+    "unidad": "unidad",
+<<<<<<< HEAD
+    "precio": "0,70"
+=======
+    "precio_unidad": "0,70"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "cebollita perla",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "1,62"
+=======
+    "precio_unidad": "1,62"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "centollo fresco",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "13,42"
+=======
+    "precio_unidad": "13,42"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "cereales fibra",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "3,27"
+=======
+    "precio_unidad": "3,27"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "cereza agria",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "5,42"
+=======
+    "precio_unidad": "5,42"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "cereza negra",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "10,49"
+=======
+    "precio_unidad": "10,49"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "cereza roja confitada (pas)",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "5,13"
+=======
+    "precio_unidad": "5,13"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "cereza roja/verde",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "5,13"
+=======
+    "precio_unidad": "5,13"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "cereza verde confitada (pas)",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "5,37"
+=======
+    "precio_unidad": "5,37"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "cerezas",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "5,25"
+=======
+    "precio_unidad": "5,25"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "chalotas",
+    "unidad": "unidad",
+<<<<<<< HEAD
+    "precio": "0,85"
+=======
+    "precio_unidad": "0,85"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "champiñón",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "2,10"
+=======
+    "precio_unidad": "2,10"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "champiñón laminado",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "1,10"
+=======
+    "precio_unidad": "1,10"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "cherne congelado lomo",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "12,50"
+=======
+    "precio_unidad": "12,50"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "cherne entero congelado",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "6,50"
+=======
+    "precio_unidad": "6,50"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "cherne fresco",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "11,50"
+=======
+    "precio_unidad": "11,50"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "cherne salado",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "8,50"
+=======
+    "precio_unidad": "8,50"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "chicharro fresco",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "1,50"
+=======
+    "precio_unidad": "1,50"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "chicharrones",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "5,80"
+=======
+    "precio_unidad": "5,80"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "chile fresco",
+    "unidad": "paquete",
+<<<<<<< HEAD
+    "precio": "2,70"
+=======
+    "precio_unidad": "2,70"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "chistorra",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "5,24"
+=======
+    "precio_unidad": "5,24"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "choco limpio congelado",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "4,50"
+=======
+    "precio_unidad": "4,50"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "choco sin limpiar congelado",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "5,50"
+=======
+    "precio_unidad": "5,50"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "chocolate sobre instantaneo",
+    "unidad": "unidad",
+<<<<<<< HEAD
+    "precio": "0,14"
+=======
+    "precio_unidad": "0,14"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "chocolate taza",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "13,25"
+=======
+    "precio_unidad": "13,25"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "chocolatinas",
+    "unidad": "unidad",
+<<<<<<< HEAD
+    "precio": "0,07"
+=======
+    "precio_unidad": "0,07"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "chopitos puntilla congelado",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "4,65"
+=======
+    "precio_unidad": "4,65"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "chopped beef",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "2,23"
+=======
+    "precio_unidad": "2,23"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "chopped pavo",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "2,75"
+=======
+    "precio_unidad": "2,75"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "chopped pork",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "1,61"
+=======
+    "precio_unidad": "1,61"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "chorizo asturiano",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "6,13"
+=======
+    "precio_unidad": "6,13"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "chorizo cocinar",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "4,39"
+=======
+    "precio_unidad": "4,39"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "chorizo de cantimpalo",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "7,50"
+=======
+    "precio_unidad": "7,50"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "chorizo extra",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "5,32"
+=======
+    "precio_unidad": "5,32"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "chorizo iberico bellota",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "10,55"
+=======
+    "precio_unidad": "10,55"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "chorizo parrillero",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "5,39"
+=======
+    "precio_unidad": "5,39"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "chorizo sobrasada de untar",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "3,64"
+=======
+    "precio_unidad": "3,64"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "chufas secas",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "2,60"
+=======
+    "precio_unidad": "2,60"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "chuleta cordero congelado.",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "5,90"
+=======
+    "precio_unidad": "5,90"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "chuleta de cerdo congelado.",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "2,50"
+=======
+    "precio_unidad": "2,50"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "chuleta de cerdo iberico",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "7,50"
+=======
+    "precio_unidad": "7,50"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "chuletero cerdo congelado.",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "3,10"
+=======
+    "precio_unidad": "3,10"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "chuletero cerdo fresc.",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "3,40"
+=======
+    "precio_unidad": "3,40"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "chuletero res fresc.",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "8,95"
+=======
+    "precio_unidad": "8,95"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "chuletero ternera lechal",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "22,99"
+=======
+    "precio_unidad": "22,99"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "chupito de chocolate",
+    "unidad": "unidad",
+<<<<<<< HEAD
+    "precio": "0,19"
+=======
+    "precio_unidad": "0,19"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "churros lazos",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "1,08"
+=======
+    "precio_unidad": "1,08"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "ciervo lomo c/hueso",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "26,53"
+=======
+    "precio_unidad": "26,53"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "ciervo lomo s/hueso",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "31,50"
+=======
+    "precio_unidad": "31,50"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "cigala congelado.",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "14,50"
+=======
+    "precio_unidad": "14,50"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "cigala fresca",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "37,87"
+=======
+    "precio_unidad": "37,87"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "cilantro",
+    "unidad": "manojo",
+<<<<<<< HEAD
+    "precio": "0,28"
+=======
+    "precio_unidad": "0,28"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "cilantro semilla",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "4,95"
+=======
+    "precio_unidad": "4,95"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "ciruela amarilla",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "1,63"
+=======
+    "precio_unidad": "1,63"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "ciruela pasa sin hueso",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "3,26"
+=======
+    "precio_unidad": "3,26"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "ciruela roja",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "1,02"
+=======
+    "precio_unidad": "1,02"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "clara liquida",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "2,16"
+=======
+    "precio_unidad": "2,16"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "clavo en grano",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "17,73"
+=======
+    "precio_unidad": "17,73"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "cloruro cálcico",
+    "unidad": "lata",
+<<<<<<< HEAD
+    "precio": "12,00"
+=======
+    "precio_unidad": "12,00"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "cobertura blanca",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "2,86"
+=======
+    "precio_unidad": "2,86"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "cobertura chocolate/leche",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "7,26"
+=======
+    "precio_unidad": "7,26"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "cobertura chocolate/negro",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "6,69"
+=======
+    "precio_unidad": "6,69"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "cobertura negra",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "3,51"
+=======
+    "precio_unidad": "3,51"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "cobertura sucedaneos",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "3,51"
+=======
+    "precio_unidad": "3,51"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "cochinillo congelado.",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "7,40"
+=======
+    "precio_unidad": "7,40"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "cochinillo fresc.",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "7,50"
+=======
+    "precio_unidad": "7,50"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "coco",
+    "unidad": "unidad",
+<<<<<<< HEAD
+    "precio": "1,09"
+=======
+    "precio_unidad": "1,09"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "coco rallado",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "4,17"
+=======
+    "precio_unidad": "4,17"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "codillo de cerdo congelado.",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "1,00"
+=======
+    "precio_unidad": "1,00"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "codillo de cerdo horneado",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "4,18"
+=======
+    "precio_unidad": "4,18"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "codorniz congelado.",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "0,95"
+=======
+    "precio_unidad": "0,95"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "codorniz fresc.",
+    "unidad": "unidad",
+<<<<<<< HEAD
+    "precio": "1,30"
+=======
+    "precio_unidad": "1,30"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "cogollo lechuga",
+    "unidad": "unidad",
+<<<<<<< HEAD
+    "precio": "1,38"
+=======
+    "precio_unidad": "1,38"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "col",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "1,10"
+=======
+    "precio_unidad": "1,10"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "col bruselas congelado.",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "2,00"
+=======
+    "precio_unidad": "2,00"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "col china",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "0,58"
+=======
+    "precio_unidad": "0,58"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "col morada",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "3,40"
+=======
+    "precio_unidad": "3,40"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "cola de pescado fresco",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "0,70"
+=======
+    "precio_unidad": "0,70"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "coliflor",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "1,20"
+=======
+    "precio_unidad": "1,20"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "coliflor color",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "1,50"
+=======
+    "precio_unidad": "1,50"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "coliflor granel congelado.",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "1,19"
+=======
+    "precio_unidad": "1,19"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "colorante alimentario",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "4,92"
+=======
+    "precio_unidad": "4,92"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "colorante amarillo-yema",
+    "unidad": "l",
+<<<<<<< HEAD
+    "precio": "19,15"
+=======
+    "precio_unidad": "19,15"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "colorante azul",
+    "unidad": "l",
+<<<<<<< HEAD
+    "precio": "29,65"
+=======
+    "precio_unidad": "29,65"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "colorante oro",
+    "unidad": "unidad",
+<<<<<<< HEAD
+    "precio": "13,67"
+=======
+    "precio_unidad": "13,67"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "colorante pasteleria",
+    "unidad": "lata",
+<<<<<<< HEAD
+    "precio": "3,61"
+=======
+    "precio_unidad": "3,61"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "colorante rojo fresa",
+    "unidad": "l",
+<<<<<<< HEAD
+    "precio": "25,25"
+=======
+    "precio_unidad": "25,25"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "colorante verde pistacho",
+    "unidad": "l",
+<<<<<<< HEAD
+    "precio": "38,75"
+=======
+    "precio_unidad": "38,75"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "colorante violeta",
+    "unidad": "unidad",
+<<<<<<< HEAD
+    "precio": "4,90"
+=======
+    "precio_unidad": "4,90"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "comino en grano",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "6,83"
+=======
+    "precio_unidad": "6,83"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "comino molido",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "4,79"
+=======
+    "precio_unidad": "4,79"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "concentrado de coco",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "3,86"
+=======
+    "precio_unidad": "3,86"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "conejo congelado.",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "2,95"
+=======
+    "precio_unidad": "2,95"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "conejo hígado-rinon",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "15,37"
+=======
+    "precio_unidad": "15,37"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "conejo lomo-chuleta",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "13,77"
+=======
+    "precio_unidad": "13,77"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "conejos fresc.",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "3,50"
+=======
+    "precio_unidad": "3,50"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "confit pato fresc.",
+    "unidad": "unidad",
+<<<<<<< HEAD
+    "precio": "2,04"
+=======
+    "precio_unidad": "2,04"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "confitura de frambuesa",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "3,36"
+=======
+    "precio_unidad": "3,36"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "confitura de tomate",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "6,00"
+=======
+    "precio_unidad": "6,00"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "congrio fresco",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "7,50"
+=======
+    "precio_unidad": "7,50"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "cordero congelado.",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "8,95"
+=======
+    "precio_unidad": "8,95"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "cordero lechal",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "12,50"
+=======
+    "precio_unidad": "12,50"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "cordero pata congelado.",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "7,40"
+=======
+    "precio_unidad": "7,40"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "cordero pelibuey",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "11,00"
+=======
+    "precio_unidad": "11,00"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "corn flakes",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "2,03"
+=======
+    "precio_unidad": "2,03"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "corvina congelado",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "8,17"
+=======
+    "precio_unidad": "8,17"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "corvina filete congelado",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "4,70"
+=======
+    "precio_unidad": "4,70"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "costilla cerdo fresc.",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "3,45"
+=======
+    "precio_unidad": "3,45"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "costilla de cerdo congelado.",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "4,25"
+=======
+    "precio_unidad": "4,25"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "costilla de cerdo salada",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "2,83"
+=======
+    "precio_unidad": "2,83"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "costillar-falda ternera",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "3,10"
+=======
+    "precio_unidad": "3,10"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "cous cous",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "3,30"
+=======
+    "precio_unidad": "3,30"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "crema de cacao",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "3,18"
+=======
+    "precio_unidad": "3,18"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "crema de cacao porciones",
+    "unidad": "unidad",
+<<<<<<< HEAD
+    "precio": "0,13"
+=======
+    "precio_unidad": "0,13"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "crema de leche porcion",
+    "unidad": "unidad",
+<<<<<<< HEAD
+    "precio": "0,02"
+=======
+    "precio_unidad": "0,02"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "crema de vonagre balsam",
+    "unidad": "l",
+<<<<<<< HEAD
+    "precio": "6,52"
+=======
+    "precio_unidad": "6,52"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "crema pastelera",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "2,49"
+=======
+    "precio_unidad": "2,49"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "crema puré de castaña",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "10,91"
+=======
+    "precio_unidad": "10,91"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "crepes",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "0,30"
+=======
+    "precio_unidad": "0,30"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "croissant congelado.",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "7,46"
+=======
+    "precio_unidad": "7,46"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "croissant mini congelado.",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "0,20"
+=======
+    "precio_unidad": "0,20"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "croissant variado",
+    "unidad": "unidad",
+<<<<<<< HEAD
+    "precio": "0,13"
+=======
+    "precio_unidad": "0,13"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "cuadril de ternera congelado.",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "6,70"
+=======
+    "precio_unidad": "6,70"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "cuadril de ternera fresc.",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "7,50"
+=======
+    "precio_unidad": "7,50"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "cuajada",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "1,88"
+=======
+    "precio_unidad": "1,88"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "cuajo",
+    "unidad": "lata",
+<<<<<<< HEAD
+    "precio": "5,09"
+=======
+    "precio_unidad": "5,09"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "curado balsequillo",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "7,85"
+=======
+    "precio_unidad": "7,85"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "curry",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "5,94"
+=======
+    "precio_unidad": "5,94"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "cóctel de frutas almibar",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "0,93"
+=======
+    "precio_unidad": "0,93"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "cóctel de frutos secos",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "27,00"
+=======
+    "precio_unidad": "27,00"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "cúrcuma",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "8,50"
+=======
+    "precio_unidad": "8,50"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "decorcrem blanco",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "4,82"
+=======
+    "precio_unidad": "4,82"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "decorcrem-crema chocolate",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "5,31"
+=======
+    "precio_unidad": "5,31"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "deli yema",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "4,14"
+=======
+    "precio_unidad": "4,14"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "descafeinado sobre",
+    "unidad": "unidad",
+<<<<<<< HEAD
+    "precio": "0,08"
+=======
+    "precio_unidad": "0,08"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "dextrosa",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "6,28"
+=======
+    "precio_unidad": "6,28"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "dorada fresco",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "7,95"
+=======
+    "precio_unidad": "7,95"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "dulce batata",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "2,82"
+=======
+    "precio_unidad": "2,82"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "dulce de guayaba",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "3,72"
+=======
+    "precio_unidad": "3,72"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "dulce de leche",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "4,56"
+=======
+    "precio_unidad": "4,56"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "dulce guayaba porciones",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "4,27"
+=======
+    "precio_unidad": "4,27"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "dulce jornada gastronom.",
+    "unidad": "unidad",
+<<<<<<< HEAD
+    "precio": "0,90"
+=======
+    "precio_unidad": "0,90"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "dátiles sin hueso",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "3,25"
+=======
+    "precio_unidad": "3,25"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "edulcorante en polvo",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "59,70"
+=======
+    "precio_unidad": "59,70"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "edulcorante en sobre",
+    "unidad": "unidad",
+<<<<<<< HEAD
+    "precio": "0,02"
+=======
+    "precio_unidad": "0,02"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "embutido aleman",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "4,13"
+=======
+    "precio_unidad": "4,13"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "embutido jornada gastrono",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "10,99"
+=======
+    "precio_unidad": "10,99"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "emperador lomo fresco",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "2,65"
+=======
+    "precio_unidad": "2,65"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "emperador salado",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "9,49"
+=======
+    "precio_unidad": "9,49"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "emulsionante",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "4,95"
+=======
+    "precio_unidad": "4,95"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "endivia",
+    "unidad": "unidad",
+<<<<<<< HEAD
+    "precio": "1,20"
+=======
+    "precio_unidad": "1,20"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "enebro",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "19,80"
+=======
+    "precio_unidad": "19,80"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "eneldo",
+    "unidad": "unidad",
+<<<<<<< HEAD
+    "precio": "0,80"
+=======
+    "precio_unidad": "0,80"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "eneldo en grano",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "29,73"
+=======
+    "precio_unidad": "29,73"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "ensalada variedades",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "2,25"
+=======
+    "precio_unidad": "2,25"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "ensaladilla congelado.",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "0,91"
+=======
+    "precio_unidad": "0,91"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "escalope de cerdo",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "1,67"
+=======
+    "precio_unidad": "1,67"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "escarola",
+    "unidad": "unidad",
+<<<<<<< HEAD
+    "precio": "1,85"
+=======
+    "precio_unidad": "1,85"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "esencia de mantequilla",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "34,93"
+=======
+    "precio_unidad": "34,93"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "esencia vainilla",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "21,92"
+=======
+    "precio_unidad": "21,92"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "espagueti fino",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "1,25"
+=======
+    "precio_unidad": "1,25"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "esparragos finos",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "3,21"
+=======
+    "precio_unidad": "3,21"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "esparragos gruesos",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "3,92"
+=======
+    "precio_unidad": "3,92"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "espinaca fresca",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "1,99"
+=======
+    "precio_unidad": "1,99"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "espinacas congelado.",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "0,80"
+=======
+    "precio_unidad": "0,80"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "espirales lazo huevo",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "1,17"
+=======
+    "precio_unidad": "1,17"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "espirales lazo tricolor",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "2,33"
+=======
+    "precio_unidad": "2,33"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "espárrago tallo",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "1,24"
+=======
+    "precio_unidad": "1,24"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "espárrago triguero",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "5,40"
+=======
+    "precio_unidad": "5,40"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "espárrago verde congelado.",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "6,24"
+=======
+    "precio_unidad": "6,24"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "espárrago verde fresco",
+    "unidad": "unidad",
+<<<<<<< HEAD
+    "precio": "1,80"
+=======
+    "precio_unidad": "1,80"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "estabilizante helados",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "13,23"
+=======
+    "precio_unidad": "13,23"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "estabilizante sorbete",
+    "unidad": "l",
+<<<<<<< HEAD
+    "precio": "8,87"
+=======
+    "precio_unidad": "8,87"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "estragón",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "19,92"
+=======
+    "precio_unidad": "19,92"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "estragón fresco",
+    "unidad": "unidad",
+<<<<<<< HEAD
+    "precio": "0,80"
+=======
+    "precio_unidad": "0,80"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "fettuccini al huevo",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "2,38"
+=======
+    "precio_unidad": "2,38"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "fetuccini espinacas sémola",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "4,30"
+=======
+    "precio_unidad": "4,30"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "fiambre extra",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "6,33"
+=======
+    "precio_unidad": "6,33"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "fideo de arroz",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "7,47"
+=======
+    "precio_unidad": "7,47"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "fideo grueso",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "1,19"
+=======
+    "precio_unidad": "1,19"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "fideos finos",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "1,19"
+=======
+    "precio_unidad": "1,19"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "filete de corvina salada",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "7,75"
+=======
+    "precio_unidad": "7,75"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "filete de res congelado.",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "6,49"
+=======
+    "precio_unidad": "6,49"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "filigrana chocolate",
+    "unidad": "unidad",
+<<<<<<< HEAD
+    "precio": "0,04"
+=======
+    "precio_unidad": "0,04"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "filigrana de azúcar",
+    "unidad": "paquete",
+<<<<<<< HEAD
+    "precio": "12,12"
+=======
+    "precio_unidad": "12,12"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "flor calabacín",
+    "unidad": "unidad",
+<<<<<<< HEAD
+    "precio": "0,30"
+=======
+    "precio_unidad": "0,30"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "flores decoración pastel",
+    "unidad": "unidad",
+<<<<<<< HEAD
+    "precio": "13,07"
+=======
+    "precio_unidad": "13,07"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "foie gras canapés",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "30,85"
+=======
+    "precio_unidad": "30,85"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "frambuesa",
+    "unidad": "paquete",
+<<<<<<< HEAD
+    "precio": "4,04"
+=======
+    "precio_unidad": "4,04"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "frambuesas congelado.",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "4,04"
+=======
+    "precio_unidad": "4,04"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "frangollo",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "2,25"
+=======
+    "precio_unidad": "2,25"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "fresa congelado.",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "2,30"
+=======
+    "precio_unidad": "2,30"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "fresas",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "4,37"
+=======
+    "precio_unidad": "4,37"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "fructosa",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "7,20"
+=======
+    "precio_unidad": "7,20"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "fruta confitada entera",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "15,60"
+=======
+    "precio_unidad": "15,60"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "fruta confitada trozos",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "2,99"
+=======
+    "precio_unidad": "2,99"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "frutas del bosque congelado.",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "2,79"
+=======
+    "precio_unidad": "2,79"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "fuet",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "8,40"
+=======
+    "precio_unidad": "8,40"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "fumet",
+    "unidad": "l",
+<<<<<<< HEAD
+    "precio": "4,50"
+=======
+    "precio_unidad": "4,50"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "galletas digestivas",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "2,06"
+=======
+    "precio_unidad": "2,06"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "galletas ecológicas",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "10,40"
+=======
+    "precio_unidad": "10,40"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "galletas maria",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "1,38"
+=======
+    "precio_unidad": "1,38"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "galletas paquete 25-30g",
+    "unidad": "unidad",
+<<<<<<< HEAD
+    "precio": "0,08"
+=======
+    "precio_unidad": "0,08"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "gallina fresc.",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "1,85"
+=======
+    "precio_unidad": "1,85"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "gallo de corral",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "6,05"
+=======
+    "precio_unidad": "6,05"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "gamba fresca",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "45,00"
+=======
+    "precio_unidad": "45,00"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "gambas #5",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "5,40"
+=======
+    "precio_unidad": "5,40"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "gambas pelada",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "4,70"
+=======
+    "precio_unidad": "4,70"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "garbanzo frasco",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "1,17"
+=======
+    "precio_unidad": "1,17"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "garbanzo lechoso",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "2,09"
+=======
+    "precio_unidad": "2,09"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "garrón fresc.",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "4,50"
+=======
+    "precio_unidad": "4,50"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "gel de sílice",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "30,66"
+=======
+    "precio_unidad": "30,66"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "gelatina (brillo)",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "1,47"
+=======
+    "precio_unidad": "1,47"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "gelatina en láminas",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "21,87"
+=======
+    "precio_unidad": "21,87"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "gelatina fría",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "4,43"
+=======
+    "precio_unidad": "4,43"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "gelatina polvo",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "4,43"
+=======
+    "precio_unidad": "4,43"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "germinado paquete",
+    "unidad": "paquete",
+<<<<<<< HEAD
+    "precio": "3,00"
+=======
+    "precio_unidad": "3,00"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "glucosa",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "2,47"
+=======
+    "precio_unidad": "2,47"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "glucosa atomizada",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "47,74"
+=======
+    "precio_unidad": "47,74"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "gofio",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "1,45"
+=======
+    "precio_unidad": "1,45"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "gofio sobre individual 25 g",
+    "unidad": "unidad",
+<<<<<<< HEAD
+    "precio": "0,07"
+=======
+    "precio_unidad": "0,07"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "gotas chocolate",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "8,30"
+=======
+    "precio_unidad": "8,30"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "granada",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "2,40"
+=======
+    "precio_unidad": "2,40"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "granillo chocolate sucedaneo",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "6,13"
+=======
+    "precio_unidad": "6,13"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "granillo crocanti",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "2,73"
+=======
+    "precio_unidad": "2,73"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "granos café chocolate",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "11,35"
+=======
+    "precio_unidad": "11,35"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "grasa de pato",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "14,09"
+=======
+    "precio_unidad": "14,09"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "grasa vegetan¡l pasteleria",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "2,22"
+=======
+    "precio_unidad": "2,22"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "grosella congelado.",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "1,80"
+=======
+    "precio_unidad": "1,80"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "guayabo",
+    "unidad": "unidad",
+<<<<<<< HEAD
+    "precio": "1,16"
+=======
+    "precio_unidad": "1,16"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "guindas agrias",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "3,18"
+=======
+    "precio_unidad": "3,18"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "guindilla",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "1,75"
+=======
+    "precio_unidad": "1,75"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "guisante congelado.",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "0,95"
+=======
+    "precio_unidad": "0,95"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "guisantes",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "4,50"
+=======
+    "precio_unidad": "4,50"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "habas baby",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "10,20"
+=======
+    "precio_unidad": "10,20"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "habas de cacao",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "31,10"
+=======
+    "precio_unidad": "31,10"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "habas finas congelado.",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "1,73"
+=======
+    "precio_unidad": "1,73"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "habas fritas",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "20,25"
+=======
+    "precio_unidad": "20,25"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "habichuelas",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "1,50"
+=======
+    "precio_unidad": "1,50"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "hamburguesa 5ª\\ gama",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "34,00"
+=======
+    "precio_unidad": "34,00"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "hamburguesa congelado.",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "1,73"
+=======
+    "precio_unidad": "1,73"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "hamburguesas",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "5,67"
+=======
+    "precio_unidad": "5,67"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "harina cereales",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "2,54"
+=======
+    "precio_unidad": "2,54"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "harina de arepas",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "1,51"
+=======
+    "precio_unidad": "1,51"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "harina de arroz",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "1,92"
+=======
+    "precio_unidad": "1,92"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "harina de centeno",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "1,67"
+=======
+    "precio_unidad": "1,67"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "harina de garbanzo",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "4,10"
+=======
+    "precio_unidad": "4,10"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "harina de maíz",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "1,54"
+=======
+    "precio_unidad": "1,54"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "harina entrefuerte",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "0,38"
+=======
+    "precio_unidad": "0,38"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "harina floja",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "0,53"
+=======
+    "precio_unidad": "0,53"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "harina fuerza",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "0,54"
+=======
+    "precio_unidad": "0,54"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "harina integral",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "0,56"
+=======
+    "precio_unidad": "0,56"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "helado lt",
+    "unidad": "l",
+<<<<<<< HEAD
+    "precio": "0,72"
+=======
+    "precio_unidad": "0,72"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "hierba buena",
+    "unidad": "unidad",
+<<<<<<< HEAD
+    "precio": "0,28"
+=======
+    "precio_unidad": "0,28"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "hierbas aromáticas",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "7,60"
+=======
+    "precio_unidad": "7,60"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "higos picos",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "1,20"
+=======
+    "precio_unidad": "1,20"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "higos secos",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "3,11"
+=======
+    "precio_unidad": "3,11"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "hinojos",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "0,50"
+=======
+    "precio_unidad": "0,50"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "hojas de azúcar",
+    "unidad": "unidad",
+<<<<<<< HEAD
+    "precio": "0,05"
+=======
+    "precio_unidad": "0,05"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "hojas de parra",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "0,98"
+=======
+    "precio_unidad": "0,98"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "huesos",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "2,75"
+=======
+    "precio_unidad": "2,75"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "huesos de jamón",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "1,85"
+=======
+    "precio_unidad": "1,85"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "huevas de arenque",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "89,46"
+=======
+    "precio_unidad": "89,46"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "huevas de erizo",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "115,40"
+=======
+    "precio_unidad": "115,40"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "huevas de lumpo",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "18,00"
+=======
+    "precio_unidad": "18,00"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "huevas de salmón",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "62,03"
+=======
+    "precio_unidad": "62,03"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "huevo liquido",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "1,73"
+=======
+    "precio_unidad": "1,73"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "huevos de codorniz",
+    "unidad": "unidad",
+<<<<<<< HEAD
+    "precio": "0,07"
+=======
+    "precio_unidad": "0,07"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "huevos de pascua",
+    "unidad": "unidad",
+<<<<<<< HEAD
+    "precio": "1,20"
+=======
+    "precio_unidad": "1,20"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "huevos m",
+    "unidad": "unidad",
+<<<<<<< HEAD
+    "precio": "0,09"
+=======
+    "precio_unidad": "0,09"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "huevos xl",
+    "unidad": "unidad",
+<<<<<<< HEAD
+    "precio": "0,19"
+=======
+    "precio_unidad": "0,19"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "hígado de cerdo",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "2,24"
+=======
+    "precio_unidad": "2,24"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "hígado de pollo",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "1,90"
+=======
+    "precio_unidad": "1,90"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "hígado de vacuno",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "2,95"
+=======
+    "precio_unidad": "2,95"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "impulsor en polvo",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "4,32"
+=======
+    "precio_unidad": "4,32"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "ingredientes",
+    "unidad": "unidad",
+<<<<<<< HEAD
+    "precio": "PRECIO / UNID"
+=======
+    "precio_unidad": "PRECIO / UNID"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "jabalí ragout/tacos",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "8,94"
+=======
+    "precio_unidad": "8,94"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "jamoncito de ala congelado.",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "2,35"
+=======
+    "precio_unidad": "2,35"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "jamón bodega sin\\ hueso",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "8,67"
+=======
+    "precio_unidad": "8,67"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "jamón iberico bellota sin\\ hueso",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "12,24"
+=======
+    "precio_unidad": "12,24"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "jamón iberico de cebo",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "35,00"
+=======
+    "precio_unidad": "35,00"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "jamón iberico pn bellota",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "8,91"
+=======
+    "precio_unidad": "8,91"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "jamón serrano",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "8,30"
+=======
+    "precio_unidad": "8,30"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "jamón york 11x11",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "2,02"
+=======
+    "precio_unidad": "2,02"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "jamón york extra",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "4,51"
+=======
+    "precio_unidad": "4,51"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "jareas de pescado",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "17,09"
+=======
+    "precio_unidad": "17,09"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "jengibre",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "3,80"
+=======
+    "precio_unidad": "3,80"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "jengibre molido",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "5,60"
+=======
+    "precio_unidad": "5,60"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "judias congelado.",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "1,01"
+=======
+    "precio_unidad": "1,01"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "judía verde ancha",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "3,63"
+=======
+    "precio_unidad": "3,63"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "ketchup sobre",
+    "unidad": "unidad",
+<<<<<<< HEAD
+    "precio": "0,03"
+=======
+    "precio_unidad": "0,03"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "kiwi",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "1,76"
+=======
+    "precio_unidad": "1,76"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "lagrimas ibericas",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "9,20"
+=======
+    "precio_unidad": "9,20"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "langosta congelado.",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "21,85"
+=======
+    "precio_unidad": "21,85"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "langostino 2",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "16,00"
+=======
+    "precio_unidad": "16,00"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "langostino 3",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "7,75"
+=======
+    "precio_unidad": "7,75"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "langostino 4",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "8,00"
+=======
+    "precio_unidad": "8,00"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "langostino 5",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "6,75"
+=======
+    "precio_unidad": "6,75"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "lapas fresco",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "7,95"
+=======
+    "precio_unidad": "7,95"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "lasana",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "8,33"
+=======
+    "precio_unidad": "8,33"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "laurel",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "16,66"
+=======
+    "precio_unidad": "16,66"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "lavanda",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "18,50"
+=======
+    "precio_unidad": "18,50"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "leche cabra",
+    "unidad": "l",
+<<<<<<< HEAD
+    "precio": "1,12"
+=======
+    "precio_unidad": "1,12"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "leche condensada",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "1,85"
+=======
+    "precio_unidad": "1,85"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "leche condesada",
+    "unidad": "sobre",
+<<<<<<< HEAD
+    "precio": "0,07"
+=======
+    "precio_unidad": "0,07"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "leche de almendras",
+    "unidad": "l",
+<<<<<<< HEAD
+    "precio": "2,20"
+=======
+    "precio_unidad": "2,20"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "leche de avena",
+    "unidad": "l",
+<<<<<<< HEAD
+    "precio": "1,52"
+=======
+    "precio_unidad": "1,52"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "leche de coco",
+    "unidad": "l",
+<<<<<<< HEAD
+    "precio": "2,90"
+=======
+    "precio_unidad": "2,90"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "leche de soja",
+    "unidad": "l",
+<<<<<<< HEAD
+    "precio": "0,98"
+=======
+    "precio_unidad": "0,98"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "leche desnatada",
+    "unidad": "l",
+<<<<<<< HEAD
+    "precio": "0,54"
+=======
+    "precio_unidad": "0,54"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "leche en polvo",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "5,23"
+=======
+    "precio_unidad": "5,23"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "leche entera",
+    "unidad": "l",
+<<<<<<< HEAD
+    "precio": "0,55"
+=======
+    "precio_unidad": "0,55"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "leche entera sin lactosa",
+    "unidad": "l",
+<<<<<<< HEAD
+    "precio": "1,35"
+=======
+    "precio_unidad": "1,35"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "leche evaporado",
+    "unidad": "l",
+<<<<<<< HEAD
+    "precio": "1,95"
+=======
+    "precio_unidad": "1,95"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "leche fresca",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "0,89"
+=======
+    "precio_unidad": "0,89"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "leche semidesnatada",
+    "unidad": "l",
+<<<<<<< HEAD
+    "precio": "0,89"
+=======
+    "precio_unidad": "0,89"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "lechuga",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "1,20"
+=======
+    "precio_unidad": "1,20"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "lechuga iceberg",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "3,50"
+=======
+    "precio_unidad": "3,50"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "lechuga roja",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "0,70"
+=======
+    "precio_unidad": "0,70"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "lecitina soja",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "56,60"
+=======
+    "precio_unidad": "56,60"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "lengua res",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "5,00"
+=======
+    "precio_unidad": "5,00"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "lenguado entero congelado",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "5,60"
+=======
+    "precio_unidad": "5,60"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "lenguado filete congelado",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "4,80"
+=======
+    "precio_unidad": "4,80"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "lenguado fresco",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "16,80"
+=======
+    "precio_unidad": "16,80"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "lenteja colores hindu",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "2,50"
+=======
+    "precio_unidad": "2,50"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "lenteja de lanzarote",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "1,59"
+=======
+    "precio_unidad": "1,59"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "lenteja peqeuna",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "1,33"
+=======
+    "precio_unidad": "1,33"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "levadura para pan",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "8,80"
+=======
+    "precio_unidad": "8,80"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "lima",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "4,80"
+=======
+    "precio_unidad": "4,80"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "limones",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "2,15"
+=======
+    "precio_unidad": "2,15"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "limón confitado",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "8,75"
+=======
+    "precio_unidad": "8,75"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "limón polvo",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "17,96"
+=======
+    "precio_unidad": "17,96"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "lomo adobado",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "3,95"
+=======
+    "precio_unidad": "3,95"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "lomo bola congelado.",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "5,00"
+=======
+    "precio_unidad": "5,00"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "lomo bola fresc.",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "5,90"
+=======
+    "precio_unidad": "5,90"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "lomo buey",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "6,95"
+=======
+    "precio_unidad": "6,95"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "lomo cinta congelado.",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "3,15"
+=======
+    "precio_unidad": "3,15"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "lomo cinta fresc.",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "6,95"
+=======
+    "precio_unidad": "6,95"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "lomo embuchado",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "31,87"
+=======
+    "precio_unidad": "31,87"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "lomo iberico bellota",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "25,58"
+=======
+    "precio_unidad": "25,58"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "lubina fresco",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "7,95"
+=======
+    "precio_unidad": "7,95"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "lubina salada",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "4,50"
+=======
+    "precio_unidad": "4,50"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "lychee",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "4,25"
+=======
+    "precio_unidad": "4,25"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "macadamia",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "15,95"
+=======
+    "precio_unidad": "15,95"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "macarrones concha",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "1,19"
+=======
+    "precio_unidad": "1,19"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "macarrones pluma",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "1,13"
+=======
+    "precio_unidad": "1,13"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "macarrón fresco",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "6,11"
+=======
+    "precio_unidad": "6,11"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "magret de pato",
+    "unidad": "unidad",
+<<<<<<< HEAD
+    "precio": "11,80"
+=======
+    "precio_unidad": "11,80"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "magret de pato congelado.",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "14,20"
+=======
+    "precio_unidad": "14,20"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "magro de cerdo",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "6,50"
+=======
+    "precio_unidad": "6,50"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "maicena",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "4,33"
+=======
+    "precio_unidad": "4,33"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "malta tostado",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "2,10"
+=======
+    "precio_unidad": "2,10"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "maltosa",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "3,00"
+=======
+    "precio_unidad": "3,00"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "mandarinas",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "1,45"
+=======
+    "precio_unidad": "1,45"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "manga roja",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "4,00"
+=======
+    "precio_unidad": "4,00"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "mango chutney",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "3,00"
+=======
+    "precio_unidad": "3,00"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "mango congelado.",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "2,48"
+=======
+    "precio_unidad": "2,48"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "mango conserva",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "2,81"
+=======
+    "precio_unidad": "2,81"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "mangos",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "2,80"
+=======
+    "precio_unidad": "2,80"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "manos de cerdo",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "0,90"
+=======
+    "precio_unidad": "0,90"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "manteca confitada",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "2,27"
+=======
+    "precio_unidad": "2,27"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "manteca de cacao",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "23,75"
+=======
+    "precio_unidad": "23,75"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "manteca de cerdo",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "1,53"
+=======
+    "precio_unidad": "1,53"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "mantequilla",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "4,82"
+=======
+    "precio_unidad": "4,82"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "mantequilla clarificada",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "10,60"
+=======
+    "precio_unidad": "10,60"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "mantequilla porcion",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "0,05"
+=======
+    "precio_unidad": "0,05"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "manzana golden",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "1,15"
+=======
+    "precio_unidad": "1,15"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "manzana reineta",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "1,85"
+=======
+    "precio_unidad": "1,85"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "manzana roja",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "0,70"
+=======
+    "precio_unidad": "0,70"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "manzanilla",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "10,50"
+=======
+    "precio_unidad": "10,50"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "manzanilla sobre",
+    "unidad": "sobre",
+<<<<<<< HEAD
+    "precio": "0,04"
+=======
+    "precio_unidad": "0,04"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "margarina croissant",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "2,33"
+=======
+    "precio_unidad": "2,33"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "margarina hojaldre",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "2,33"
+=======
+    "precio_unidad": "2,33"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "margarina porcion",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "0,03"
+=======
+    "precio_unidad": "0,03"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "marrón glacé",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "38,83"
+=======
+    "precio_unidad": "38,83"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "mayonesa",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "1,25"
+=======
+    "precio_unidad": "1,25"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "mayonesa sobre",
+    "unidad": "unidad",
+<<<<<<< HEAD
+    "precio": "0,03"
+=======
+    "precio_unidad": "0,03"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "mazapán",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "5,96"
+=======
+    "precio_unidad": "5,96"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "maíz congelado.",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "2,01"
+=======
+    "precio_unidad": "2,01"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "maíz dulce",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "0,99"
+=======
+    "precio_unidad": "0,99"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "medregal congelado",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "4,10"
+=======
+    "precio_unidad": "4,10"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "mejillón congelado",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "5,20"
+=======
+    "precio_unidad": "5,20"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "mejillón fresco",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "5,20"
+=======
+    "precio_unidad": "5,20"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "mejorante",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "6,04"
+=======
+    "precio_unidad": "6,04"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "mejorante precocinado",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "5,30"
+=======
+    "precio_unidad": "5,30"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "melisa",
+    "unidad": "unidad",
+<<<<<<< HEAD
+    "precio": "0,70"
+=======
+    "precio_unidad": "0,70"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "melocotón",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "1,25"
+=======
+    "precio_unidad": "1,25"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "melocotón almibar",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "0,86"
+=======
+    "precio_unidad": "0,86"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "melon",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "0,89"
+=======
+    "precio_unidad": "0,89"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "membrillo",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "3,72"
+=======
+    "precio_unidad": "3,72"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "membrillo porcion",
+    "unidad": "unidad",
+<<<<<<< HEAD
+    "precio": "4,27"
+=======
+    "precio_unidad": "4,27"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "menestra congelado.",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "0,86"
+=======
+    "precio_unidad": "0,86"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "menta",
+    "unidad": "manojo",
+<<<<<<< HEAD
+    "precio": "0,50"
+=======
+    "precio_unidad": "0,50"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "menta poleo",
+    "unidad": "sobre",
+<<<<<<< HEAD
+    "precio": "0,04"
+=======
+    "precio_unidad": "0,04"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "merlucilla-pescadilla",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "6,79"
+=======
+    "precio_unidad": "6,79"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "merluza entera congelado",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "4,90"
+=======
+    "precio_unidad": "4,90"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "merluza filete c/piel congelado",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "3,14"
+=======
+    "precio_unidad": "3,14"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "merluza filete s/piel congelado",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "3,10"
+=======
+    "precio_unidad": "3,10"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "merluza fresco",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "8,95"
+=======
+    "precio_unidad": "8,95"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "mermelada arándano",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "3,64"
+=======
+    "precio_unidad": "3,64"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "mermelada dietética sabores",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "5,10"
+=======
+    "precio_unidad": "5,10"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "mermelada frambuesa-pa",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "2,15"
+=======
+    "precio_unidad": "2,15"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "mermelada fresa-past.",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "2,05"
+=======
+    "precio_unidad": "2,05"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "mermelada hotel porción",
+    "unidad": "unidad",
+<<<<<<< HEAD
+    "precio": "0,20"
+=======
+    "precio_unidad": "0,20"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "mermelada kiwi-pastel",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "2,08"
+=======
+    "precio_unidad": "2,08"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "mermelada naranja past.",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "3,76"
+=======
+    "precio_unidad": "3,76"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "mermelada personal porción",
+    "unidad": "unidad",
+<<<<<<< HEAD
+    "precio": "0,03"
+=======
+    "precio_unidad": "0,03"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "mermelada sabores",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "2,28"
+=======
+    "precio_unidad": "2,28"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "mero filete congelado",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "4,85"
+=======
+    "precio_unidad": "4,85"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "mero fresco",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "13,90"
+=======
+    "precio_unidad": "13,90"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "mezcla de setas",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "0,70"
+=======
+    "precio_unidad": "0,70"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "mezcla verduras sopa",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "1,55"
+=======
+    "precio_unidad": "1,55"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "micro mezclum",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "27,00"
+=======
+    "precio_unidad": "27,00"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "miel de abeja",
+    "unidad": "l",
+<<<<<<< HEAD
+    "precio": "4,09"
+=======
+    "precio_unidad": "4,09"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "miel de cana",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "6,20"
+=======
+    "precio_unidad": "6,20"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "miel de palma",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "19,51"
+=======
+    "precio_unidad": "19,51"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "miel de romero",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "7,77"
+=======
+    "precio_unidad": "7,77"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "miel en porciones",
+    "unidad": "unidad",
+<<<<<<< HEAD
+    "precio": "0,20"
+=======
+    "precio_unidad": "0,20"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "mini cono chocolate",
+    "unidad": "unidad",
+<<<<<<< HEAD
+    "precio": "0,57"
+=======
+    "precio_unidad": "0,57"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "mini delicia dulce surtida",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "3,97"
+=======
+    "precio_unidad": "3,97"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "mini delicia salada surtida",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "5,60"
+=======
+    "precio_unidad": "5,60"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "mini mazorcas",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "3,17"
+=======
+    "precio_unidad": "3,17"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "mini pepino conserva",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "7,08"
+=======
+    "precio_unidad": "7,08"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "mini pimiento",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "4,00"
+=======
+    "precio_unidad": "4,00"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "miso",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "6,00"
+=======
+    "precio_unidad": "6,00"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "mojo rojo",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "13,86"
+=======
+    "precio_unidad": "13,86"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "mora",
+    "unidad": "paquete",
+<<<<<<< HEAD
+    "precio": "3,55"
+=======
+    "precio_unidad": "3,55"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "moras congelado.",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "3,71"
+=======
+    "precio_unidad": "3,71"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "morcilla dulce",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "3,73"
+=======
+    "precio_unidad": "3,73"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "morcilla salada",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "1,61"
+=======
+    "precio_unidad": "1,61"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "morcillo-garrón ternera",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "6,00"
+=======
+    "precio_unidad": "6,00"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "morcon",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "19,20"
+=======
+    "precio_unidad": "19,20"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "morena fresco",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "8,50"
+=======
+    "precio_unidad": "8,50"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "morilla deshidratada",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "516,66"
+=======
+    "precio_unidad": "516,66"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "mortadela",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "5,63"
+=======
+    "precio_unidad": "5,63"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "mostaza dijon",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "12,23"
+=======
+    "precio_unidad": "12,23"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "mostaza dulce",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "10,15"
+=======
+    "precio_unidad": "10,15"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "mostaza fuerte",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "5,55"
+=======
+    "precio_unidad": "5,55"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "mostaza grano",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "11,91"
+=======
+    "precio_unidad": "11,91"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "mostaza sobre",
+    "unidad": "unidad",
+<<<<<<< HEAD
+    "precio": "0,20"
+=======
+    "precio_unidad": "0,20"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "mousse de pato",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "6,67"
+=======
+    "precio_unidad": "6,67"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "muesli",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "1,64"
+=======
+    "precio_unidad": "1,64"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "muslo faisan relleno",
+    "unidad": "unidad",
+<<<<<<< HEAD
+    "precio": "3,40"
+=======
+    "precio_unidad": "3,40"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "nabo blanco",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "1,80"
+=======
+    "precio_unidad": "1,80"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "nachos",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "6,88"
+=======
+    "precio_unidad": "6,88"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "nalga",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "5,90"
+=======
+    "precio_unidad": "5,90"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "names",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "5,40"
+=======
+    "precio_unidad": "5,40"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "naranja",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "1,32"
+=======
+    "precio_unidad": "1,32"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "naranja confitada",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "3,67"
+=======
+    "precio_unidad": "3,67"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "nata en espray",
+    "unidad": "unidad",
+<<<<<<< HEAD
+    "precio": "0,95"
+=======
+    "precio_unidad": "0,95"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "nata liquida",
+    "unidad": "l",
+<<<<<<< HEAD
+    "precio": "2,45"
+=======
+    "precio_unidad": "2,45"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "nata mix vegetal",
+    "unidad": "l",
+<<<<<<< HEAD
+    "precio": "2,23"
+=======
+    "precio_unidad": "2,23"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "navajas congelado.",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "4,75"
+=======
+    "precio_unidad": "4,75"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "necoras",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "8,80"
+=======
+    "precio_unidad": "8,80"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "nectarina",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "14,00"
+=======
+    "precio_unidad": "14,00"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "ninos comunion",
+    "unidad": "unidad",
+<<<<<<< HEAD
+    "precio": "2,53"
+=======
+    "precio_unidad": "2,53"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "noras",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "35,00"
+=======
+    "precio_unidad": "35,00"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "nueces cascara",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "2,00"
+=======
+    "precio_unidad": "2,00"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "nueces peladas",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "10,93"
+=======
+    "precio_unidad": "10,93"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "nuez moscada",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "2,08"
+=======
+    "precio_unidad": "2,08"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "nuez moscada",
+    "unidad": "unidad",
+<<<<<<< HEAD
+    "precio": "1,94"
+=======
+    "precio_unidad": "1,94"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "níscalo",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "3,00"
+=======
+    "precio_unidad": "3,00"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "nísperos",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "5,00"
+=======
+    "precio_unidad": "5,00"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "orejones de albaricoque",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "1,99"
+=======
+    "precio_unidad": "1,99"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "orejones de tomate",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "18,00"
+=======
+    "precio_unidad": "18,00"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "orégano",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "6,09"
+=======
+    "precio_unidad": "6,09"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "orégano",
+    "unidad": "manojo",
+<<<<<<< HEAD
+    "precio": "1,00"
+=======
+    "precio_unidad": "1,00"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "ossobuco",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "5,50"
+=======
+    "precio_unidad": "5,50"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "ossobuco congelado.",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "7,00"
+=======
+    "precio_unidad": "7,00"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "ostras frescas",
+    "unidad": "unidad",
+<<<<<<< HEAD
+    "precio": "2,00"
+=======
+    "precio_unidad": "2,00"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "paleta cocida fiambre",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "2,35"
+=======
+    "precio_unidad": "2,35"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "paleta de cerdo",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "3,27"
+=======
+    "precio_unidad": "3,27"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "paleta ibérica. bellota sin\\ hueso",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "40,54"
+=======
+    "precio_unidad": "40,54"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "palitos de cangrejo",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "2,15"
+=======
+    "precio_unidad": "2,15"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "palmitos",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "2,64"
+=======
+    "precio_unidad": "2,64"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "palomita congelado.",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "5,50"
+=======
+    "precio_unidad": "5,50"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "pampano congelado",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "8,95"
+=======
+    "precio_unidad": "8,95"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "pampano fresco",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "12,50"
+=======
+    "precio_unidad": "12,50"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "pan artesano",
+    "unidad": "unidad",
+<<<<<<< HEAD
+    "precio": "0,55"
+=======
+    "precio_unidad": "0,55"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "pan baguette",
+    "unidad": "unidad",
+<<<<<<< HEAD
+    "precio": "0,57"
+=======
+    "precio_unidad": "0,57"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "pan barra",
+    "unidad": "unidad",
+<<<<<<< HEAD
+    "precio": "0,57"
+=======
+    "precio_unidad": "0,57"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "pan ciabatta",
+    "unidad": "unidad",
+<<<<<<< HEAD
+    "precio": "0,13"
+=======
+    "precio_unidad": "0,13"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "pan congelado",
+    "unidad": "unidad",
+<<<<<<< HEAD
+    "precio": "0,05"
+=======
+    "precio_unidad": "0,05"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "pan grissini",
+    "unidad": "paquete",
+<<<<<<< HEAD
+    "precio": "0,68"
+=======
+    "precio_unidad": "0,68"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "pan hamburguesa grande",
+    "unidad": "unidad",
+<<<<<<< HEAD
+    "precio": "0,22"
+=======
+    "precio_unidad": "0,22"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "pan hamburguesa pequeno",
+    "unidad": "unidad",
+<<<<<<< HEAD
+    "precio": "0,11"
+=======
+    "precio_unidad": "0,11"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "pan mini congelado",
+    "unidad": "unidad",
+<<<<<<< HEAD
+    "precio": "0,16"
+=======
+    "precio_unidad": "0,16"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "pan mini tostada",
+    "unidad": "bolsa",
+<<<<<<< HEAD
+    "precio": "1,36"
+=======
+    "precio_unidad": "1,36"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "pan molde americano",
+    "unidad": "unidad",
+<<<<<<< HEAD
+    "precio": "1,70"
+=======
+    "precio_unidad": "1,70"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "pan molde integral",
+    "unidad": "paquete",
+<<<<<<< HEAD
+    "precio": "1,40"
+=======
+    "precio_unidad": "1,40"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "pan molde integral c-c",
+    "unidad": "paquete",
+<<<<<<< HEAD
+    "precio": "0,87"
+=======
+    "precio_unidad": "0,87"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "pan molde sin corteza",
+    "unidad": "paquete",
+<<<<<<< HEAD
+    "precio": "2,50"
+=======
+    "precio_unidad": "2,50"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "pan molde super",
+    "unidad": "paquete",
+<<<<<<< HEAD
+    "precio": "2,20"
+=======
+    "precio_unidad": "2,20"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "pan negro",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "5,00"
+=======
+    "precio_unidad": "5,00"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "pan perro caliente",
+    "unidad": "unidad",
+<<<<<<< HEAD
+    "precio": "0,18"
+=======
+    "precio_unidad": "0,18"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "pan pita",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "4,55"
+=======
+    "precio_unidad": "4,55"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "pan pulga",
+    "unidad": "unidad",
+<<<<<<< HEAD
+    "precio": "0,04"
+=======
+    "precio_unidad": "0,04"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "pan rallado",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "0,45"
+=======
+    "precio_unidad": "0,45"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "pan tostado integral",
+    "unidad": "paquete",
+<<<<<<< HEAD
+    "precio": "1,36"
+=======
+    "precio_unidad": "1,36"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "panceta fresc.",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "10,50"
+=======
+    "precio_unidad": "10,50"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "panceta salada",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "2,80"
+=======
+    "precio_unidad": "2,80"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "panes de especias",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "5,50"
+=======
+    "precio_unidad": "5,50"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "papa antiguas",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "0,55"
+=======
+    "precio_unidad": "0,55"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "papa arrugar",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "0,82"
+=======
+    "precio_unidad": "0,82"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "papa dado congelado.",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "1,17"
+=======
+    "precio_unidad": "1,17"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "papa duquesa congelado.",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "1,56"
+=======
+    "precio_unidad": "1,56"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "papa negra",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "5,89"
+=======
+    "precio_unidad": "5,89"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "papa parisienne congelado.",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "0,80"
+=======
+    "precio_unidad": "0,80"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "papa prefritas congelado.",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "0,79"
+=======
+    "precio_unidad": "0,79"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "papada de cerdo",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "2,25"
+=======
+    "precio_unidad": "2,25"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "papaya",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "3,10"
+=======
+    "precio_unidad": "3,10"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "papaya congelado.",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "2,40"
+=======
+    "precio_unidad": "2,40"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "papel de arroz",
+    "unidad": "paquete",
+<<<<<<< HEAD
+    "precio": "6,75"
+=======
+    "precio_unidad": "6,75"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "papel siliconado",
+    "unidad": "paquete",
+<<<<<<< HEAD
+    "precio": "27,00"
+=======
+    "precio_unidad": "27,00"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "parchita",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "6,00"
+=======
+    "precio_unidad": "6,00"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "pareja novios",
+    "unidad": "unidad",
+<<<<<<< HEAD
+    "precio": "8,93"
+=======
+    "precio_unidad": "8,93"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "pargo fresco",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "12,90"
+=======
+    "precio_unidad": "12,90"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "pasas sultanas",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "2,66"
+=======
+    "precio_unidad": "2,66"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "pasta amarena",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "15,68"
+=======
+    "precio_unidad": "15,68"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "pasta aroma cheescake (t)",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "14,12"
+=======
+    "precio_unidad": "14,12"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "pasta aroma vainilla",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "21,92"
+=======
+    "precio_unidad": "21,92"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "pasta avellana aroma",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "14,96"
+=======
+    "precio_unidad": "14,96"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "pasta brick",
+    "unidad": "unidad",
+<<<<<<< HEAD
+    "precio": "0,14"
+=======
+    "precio_unidad": "0,14"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "pasta cacahuete",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "16,64"
+=======
+    "precio_unidad": "16,64"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "pasta cereza aroma",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "18,20"
+=======
+    "precio_unidad": "18,20"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "pasta champan aroma",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "19,75"
+=======
+    "precio_unidad": "19,75"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "pasta crema mandarina",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "11,96"
+=======
+    "precio_unidad": "11,96"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "pasta crema mojito",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "11,25"
+=======
+    "precio_unidad": "11,25"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "pasta de aceitunas",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "13,85"
+=======
+    "precio_unidad": "13,85"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "pasta empanadillas",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "6,76"
+=======
+    "precio_unidad": "6,76"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "pasta filo",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "13,37"
+=======
+    "precio_unidad": "13,37"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "pasta frambuesa aroma",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "16,85"
+=======
+    "precio_unidad": "16,85"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "pasta fresa aroma",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "18,26"
+=======
+    "precio_unidad": "18,26"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "pasta fresca",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "6,00"
+=======
+    "precio_unidad": "6,00"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "pasta galletas cookies",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "11,77"
+=======
+    "precio_unidad": "11,77"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "pasta giandua",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "20,45"
+=======
+    "precio_unidad": "20,45"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "pasta kataifi",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "12,11"
+=======
+    "precio_unidad": "12,11"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "pasta limón aromas",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "12,03"
+=======
+    "precio_unidad": "12,03"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "pasta mango aroma",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "24,70"
+=======
+    "precio_unidad": "24,70"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "pasta maracuya aroma",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "29,10"
+=======
+    "precio_unidad": "29,10"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "pasta menta aroma",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "17,00"
+=======
+    "precio_unidad": "17,00"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "pasta moka aroma",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "13,30"
+=======
+    "precio_unidad": "13,30"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "pasta naranaja aroma",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "2,33"
+=======
+    "precio_unidad": "2,33"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "pasta pina aroma",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "13,13"
+=======
+    "precio_unidad": "13,13"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "pasta plátano aroma",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "15,07"
+=======
+    "precio_unidad": "15,07"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "pasta rollo de primavera",
+    "unidad": "paquete",
+<<<<<<< HEAD
+    "precio": "3,50"
+=======
+    "precio_unidad": "3,50"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "pasta selva negra aroma",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "24,01"
+=======
+    "precio_unidad": "24,01"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "pasta wanton",
+    "unidad": "paquete",
+<<<<<<< HEAD
+    "precio": "1,75"
+=======
+    "precio_unidad": "1,75"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "pastas te",
+    "unidad": "unidad",
+<<<<<<< HEAD
+    "precio": "0,09"
+=======
+    "precio_unidad": "0,09"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "pasteleria variada",
+    "unidad": "unidad",
+<<<<<<< HEAD
+    "precio": "1,16"
+=======
+    "precio_unidad": "1,16"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "pastillaje-azúcar moldeable",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "8,20"
+=======
+    "precio_unidad": "8,20"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "pastillas regaliz",
+    "unidad": "caja",
+<<<<<<< HEAD
+    "precio": "4,25"
+=======
+    "precio_unidad": "4,25"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "pata de cerdo asada",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "1,00"
+=======
+    "precio_unidad": "1,00"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "pata de cerdo congelado.",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "2,20"
+=======
+    "precio_unidad": "2,20"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "pata de cerdo fresc.",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "6,38"
+=======
+    "precio_unidad": "6,38"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "pato",
+    "unidad": "unidad",
+<<<<<<< HEAD
+    "precio": "5,95"
+=======
+    "precio_unidad": "5,95"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "pato congelado.",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "2,75"
+=======
+    "precio_unidad": "2,75"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "paté restaurante",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "4,60"
+=======
+    "precio_unidad": "4,60"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "pavo entero congelado.",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "3,10"
+=======
+    "precio_unidad": "3,10"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "pavo fresc.",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "3,95"
+=======
+    "precio_unidad": "3,95"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "pavo jamón",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "3,31"
+=======
+    "precio_unidad": "3,31"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "pavo muslo congelado.",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "3,10"
+=======
+    "precio_unidad": "3,10"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "pavo pechuga congelado.",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "5,75"
+=======
+    "precio_unidad": "5,75"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "pavo pechuga embutido",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "3,85"
+=======
+    "precio_unidad": "3,85"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "pavo pechuga fresc.",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "5,95"
+=======
+    "precio_unidad": "5,95"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "pavo redondo",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "3,40"
+=======
+    "precio_unidad": "3,40"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "peceto-filo congelado.",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "5,60"
+=======
+    "precio_unidad": "5,60"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "peceto-filo fresc.",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "5,95"
+=======
+    "precio_unidad": "5,95"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "pectina",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "15,62"
+=======
+    "precio_unidad": "15,62"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "pepinillos",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "1,18"
+=======
+    "precio_unidad": "1,18"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "pepino",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "1,28"
+=======
+    "precio_unidad": "1,28"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "pera",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "1,80"
+=======
+    "precio_unidad": "1,80"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "pera almibar",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "0,70"
+=======
+    "precio_unidad": "0,70"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "perca filete congelado",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "5,25"
+=======
+    "precio_unidad": "5,25"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "perdices congelado. pieza",
+    "unidad": "unidad",
+<<<<<<< HEAD
+    "precio": "5,15"
+=======
+    "precio_unidad": "5,15"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "perdiz",
+    "unidad": "unidad",
+<<<<<<< HEAD
+    "precio": "6,50"
+=======
+    "precio_unidad": "6,50"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "perejil",
+    "unidad": "unidad",
+<<<<<<< HEAD
+    "precio": "0,28"
+=======
+    "precio_unidad": "0,28"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "perejil deshidratado",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "2,06"
+=======
+    "precio_unidad": "2,06"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "perlas oro (pasteleria)",
+    "unidad": "paquete",
+<<<<<<< HEAD
+    "precio": "26,87"
+=======
+    "precio_unidad": "26,87"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "perlas plata (pasteleria)",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "27,90"
+=======
+    "precio_unidad": "27,90"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "pescadilla",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "7,25"
+=======
+    "precio_unidad": "7,25"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "pescado azul lomo congelado",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "4,00"
+=======
+    "precio_unidad": "4,00"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "petit four blanco",
+    "unidad": "unidad",
+<<<<<<< HEAD
+    "precio": "0,45"
+=======
+    "precio_unidad": "0,45"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "petit four choco",
+    "unidad": "unidad",
+<<<<<<< HEAD
+    "precio": "0,45"
+=======
+    "precio_unidad": "0,45"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "peto congelado",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "4,80"
+=======
+    "precio_unidad": "4,80"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "pez espada lomo congelado",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "4,68"
+=======
+    "precio_unidad": "4,68"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "picantones congelado.",
+    "unidad": "unidad",
+<<<<<<< HEAD
+    "precio": "3,50"
+=======
+    "precio_unidad": "3,50"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "pichón",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "18,93"
+=======
+    "precio_unidad": "18,93"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "pierna añojo fresc.",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "5,40"
+=======
+    "precio_unidad": "5,40"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "pierna cordero lechal des.",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "28,00"
+=======
+    "precio_unidad": "28,00"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "pierna-rueda ternera congelado.",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "5,20"
+=======
+    "precio_unidad": "5,20"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "pierna/paleta cordero congelado.",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "10,90"
+=======
+    "precio_unidad": "10,90"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "pierna/paleta de cordero",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "6,30"
+=======
+    "precio_unidad": "6,30"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "pimentón de la vera",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "9,26"
+=======
+    "precio_unidad": "9,26"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "pimentón dulce",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "4,34"
+=======
+    "precio_unidad": "4,34"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "pimentón picante",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "4,34"
+=======
+    "precio_unidad": "4,34"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "pimienta blanca en grano",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "20,39"
+=======
+    "precio_unidad": "20,39"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "pimienta blanca molida",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "19,68"
+=======
+    "precio_unidad": "19,68"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "pimienta de jamaica",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "19,48"
+=======
+    "precio_unidad": "19,48"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "pimienta negra en grano",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "10,76"
+=======
+    "precio_unidad": "10,76"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "pimienta negra mlida",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "13,00"
+=======
+    "precio_unidad": "13,00"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "pimienta palmera",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "104,66"
+=======
+    "precio_unidad": "104,66"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "pimienta rosa",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "20,00"
+=======
+    "precio_unidad": "20,00"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "pimienta sobre",
+    "unidad": "unidad",
+<<<<<<< HEAD
+    "precio": "0,01"
+=======
+    "precio_unidad": "0,01"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "pimienta verde",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "10,32"
+=======
+    "precio_unidad": "10,32"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "pimienta verde en lata",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "3,40"
+=======
+    "precio_unidad": "3,40"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "pimiento amarillo",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "2,78"
+=======
+    "precio_unidad": "2,78"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "pimiento chorizero",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "8,84"
+=======
+    "precio_unidad": "8,84"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "pimiento congelado.",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "1,51"
+=======
+    "precio_unidad": "1,51"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "pimiento de padrón",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "2,90"
+=======
+    "precio_unidad": "2,90"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "pimiento italiano",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "2,15"
+=======
+    "precio_unidad": "2,15"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "pimiento morrón",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "3,63"
+=======
+    "precio_unidad": "3,63"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "pimiento piquillo",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "3,63"
+=======
+    "precio_unidad": "3,63"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "pimiento rojo",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "2,40"
+=======
+    "precio_unidad": "2,40"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "pimiento verde",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "1,60"
+=======
+    "precio_unidad": "1,60"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "pina congelado.",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "2,08"
+=======
+    "precio_unidad": "2,08"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "pina en almibar",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "1,09"
+=======
+    "precio_unidad": "1,09"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "pina millo",
+    "unidad": "unidad",
+<<<<<<< HEAD
+    "precio": "1,15"
+=======
+    "precio_unidad": "1,15"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "pina tropical",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "3,85"
+=======
+    "precio_unidad": "3,85"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "pinones",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "70,00"
+=======
+    "precio_unidad": "70,00"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "piparra en vinagre",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "17,00"
+=======
+    "precio_unidad": "17,00"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "pipas de calabaza",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "12,66"
+=======
+    "precio_unidad": "12,66"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "pipas girasol",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "2,30"
+=======
+    "precio_unidad": "2,30"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "pirámide de chocolate",
+    "unidad": "unidad",
+<<<<<<< HEAD
+    "precio": "0,94"
+=======
+    "precio_unidad": "0,94"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "pistachos pelados",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "15,96"
+=======
+    "precio_unidad": "15,96"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "pistola de res",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "5,25"
+=======
+    "precio_unidad": "5,25"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "platanos",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "0,52"
+=======
+    "precio_unidad": "0,52"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "plátano seco",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "0,65"
+=======
+    "precio_unidad": "0,65"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "pochas congelado.",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "7,48"
+=======
+    "precio_unidad": "7,48"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "pollo alas congelado.",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "2,10"
+=======
+    "precio_unidad": "2,10"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "pollo alas fresc.",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "6,68"
+=======
+    "precio_unidad": "6,68"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "pollo de corral",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "3,50"
+=======
+    "precio_unidad": "3,50"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "pollo entero congelado.",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "1,55"
+=======
+    "precio_unidad": "1,55"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "pollo fresc.",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "1,01"
+=======
+    "precio_unidad": "1,01"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "pollo jamoncito",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "1,60"
+=======
+    "precio_unidad": "1,60"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "pollo muslo congelado.",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "1,35"
+=======
+    "precio_unidad": "1,35"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "pollo muslo fresc.",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "4,50"
+=======
+    "precio_unidad": "4,50"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "pollo muslo sin\\ hueso sin\\ piel",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "2,85"
+=======
+    "precio_unidad": "2,85"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "pollo nuggets congelado.",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "3,60"
+=======
+    "precio_unidad": "3,60"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "pollo pechuga congelado.",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "2,40"
+=======
+    "precio_unidad": "2,40"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "pollo pechuga empanada",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "3,65"
+=======
+    "precio_unidad": "3,65"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "pollo pechuga fresc.",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "2,70"
+=======
+    "precio_unidad": "2,70"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "pollo picantón",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "2,99"
+=======
+    "precio_unidad": "2,99"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "polvo de regaliz",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "28,50"
+=======
+    "precio_unidad": "28,50"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "polvorones",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "5,52"
+=======
+    "precio_unidad": "5,52"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "pomelo",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "2,35"
+=======
+    "precio_unidad": "2,35"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "postre individual",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "14,47"
+=======
+    "precio_unidad": "14,47"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "pota congelado",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "4,80"
+=======
+    "precio_unidad": "4,80"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "praguayos",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "3,90"
+=======
+    "precio_unidad": "3,90"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "praliné almendra",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "6,83"
+=======
+    "precio_unidad": "6,83"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "praliné avellana",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "13,66"
+=======
+    "precio_unidad": "13,66"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "presa cerdo congelado.",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "15,25"
+=======
+    "precio_unidad": "15,25"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "presa de cerdo fresc.",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "14,50"
+=======
+    "precio_unidad": "14,50"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "presa de ternera fresc.",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "11,00"
+=======
+    "precio_unidad": "11,00"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "profiteroles",
+    "unidad": "unidad",
+<<<<<<< HEAD
+    "precio": "0,45"
+=======
+    "precio_unidad": "0,45"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "puerros",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "1,69"
+=======
+    "precio_unidad": "1,69"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "pularda entera congelado.",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "5,45"
+=======
+    "precio_unidad": "5,45"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "pulpa albaricoque congelado.",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "5,78"
+=======
+    "precio_unidad": "5,78"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "pulpa coco congelado.",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "7,74"
+=======
+    "precio_unidad": "7,74"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "pulpa de pimiento chorizero",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "8,84"
+=======
+    "precio_unidad": "8,84"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "pulpa fresa congelado.",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "5,58"
+=======
+    "precio_unidad": "5,58"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "pulpa frutas del bosque congelado.",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "5,28"
+=======
+    "precio_unidad": "5,28"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "pulpa grosella congelado.",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "5,90"
+=======
+    "precio_unidad": "5,90"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "pulpa guayaba congelado.",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "6,14"
+=======
+    "precio_unidad": "6,14"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "pulpa higo congelado.",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "6,94"
+=======
+    "precio_unidad": "6,94"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "pulpa lima congelado.",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "5,75"
+=======
+    "precio_unidad": "5,75"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "pulpa mandarina congelado.",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "8,87"
+=======
+    "precio_unidad": "8,87"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "pulpa mango congelado.",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "6,38"
+=======
+    "precio_unidad": "6,38"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "pulpa manzana congelado.",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "4,03"
+=======
+    "precio_unidad": "4,03"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "pulpa maracuya congelado.",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "8,10"
+=======
+    "precio_unidad": "8,10"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "pulpa naranja congelado.",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "6,49"
+=======
+    "precio_unidad": "6,49"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "pulpa papaya congelado.",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "6,29"
+=======
+    "precio_unidad": "6,29"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "pulpa pera congelado.",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "4,02"
+=======
+    "precio_unidad": "4,02"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "pulpa pina congelado.",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "6,11"
+=======
+    "precio_unidad": "6,11"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "pulpa pomelo congelado.",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "8,21"
+=======
+    "precio_unidad": "8,21"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "pulpo congelado",
+    "unidad": "unidad",
+<<<<<<< HEAD
+    "precio": ""
+=======
+    "precio_unidad": ""
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "pulpo congelado",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "6,20"
+=======
+    "precio_unidad": "6,20"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "pulpo fresco",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "7,94"
+=======
+    "precio_unidad": "7,94"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "puré de guindas",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "6,13"
+=======
+    "precio_unidad": "6,13"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "puré de papas",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "1,56"
+=======
+    "precio_unidad": "1,56"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "quesadilla",
+    "unidad": "unidad",
+<<<<<<< HEAD
+    "precio": "1,83"
+=======
+    "precio_unidad": "1,83"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "queso ahumado",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "0,51"
+=======
+    "precio_unidad": "0,51"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "queso ahumado barra",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "5,80"
+=======
+    "precio_unidad": "5,80"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "queso almendra",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "13,74"
+=======
+    "precio_unidad": "13,74"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "queso artesano",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "4,55"
+=======
+    "precio_unidad": "4,55"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "queso azul",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "5,78"
+=======
+    "precio_unidad": "5,78"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "queso barra",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "2,55"
+=======
+    "precio_unidad": "2,55"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "queso brie",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "0,40"
+=======
+    "precio_unidad": "0,40"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "queso cabra fresco",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "7,30"
+=======
+    "precio_unidad": "7,30"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "queso cabra semi curado",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "7,60"
+=======
+    "precio_unidad": "7,60"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "queso cabrales",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "17,48"
+=======
+    "precio_unidad": "17,48"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "queso camembert",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "0,48"
+=======
+    "precio_unidad": "0,48"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "queso cheddar",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "6,95"
+=======
+    "precio_unidad": "6,95"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "queso crema",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "5,22"
+=======
+    "precio_unidad": "5,22"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "queso curado arico",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "10,52"
+=======
+    "precio_unidad": "10,52"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "queso de flor d.o.",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "14,99"
+=======
+    "precio_unidad": "14,99"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "queso de oveja",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "0,64"
+=======
+    "precio_unidad": "0,64"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "queso emmental",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "0,70"
+=======
+    "precio_unidad": "0,70"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "queso feta",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "5,76"
+=======
+    "precio_unidad": "5,76"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "queso fresco",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "5,75"
+=======
+    "precio_unidad": "5,75"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "queso fresco ahumado",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "5,80"
+=======
+    "precio_unidad": "5,80"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "queso gofio",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "6,75"
+=======
+    "precio_unidad": "6,75"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "queso gorgonzola",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "6,65"
+=======
+    "precio_unidad": "6,65"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "queso gouda",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "3,69"
+=======
+    "precio_unidad": "3,69"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "queso gruyère",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "12,16"
+=======
+    "precio_unidad": "12,16"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "queso herreno tierno",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "8,70"
+=======
+    "precio_unidad": "8,70"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "queso idiazábal",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "12,76"
+=======
+    "precio_unidad": "12,76"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "queso majorero semi pimentón",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "10,61"
+=======
+    "precio_unidad": "10,61"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "queso manchego",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "5,75"
+=======
+    "precio_unidad": "5,75"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "queso mascarpone",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "7,40"
+=======
+    "precio_unidad": "7,40"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "queso mozarella",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "5,66"
+=======
+    "precio_unidad": "5,66"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "queso parmesano",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "12,95"
+=======
+    "precio_unidad": "12,95"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "queso picota",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "6,88"
+=======
+    "precio_unidad": "6,88"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "queso pimentón",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "6,75"
+=======
+    "precio_unidad": "6,75"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "queso quark",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "2,70"
+=======
+    "precio_unidad": "2,70"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "queso rallado",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "3,90"
+=======
+    "precio_unidad": "3,90"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "queso roquefort",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "14,23"
+=======
+    "precio_unidad": "14,23"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "queso rulo cabra",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "9,26"
+=======
+    "precio_unidad": "9,26"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "queso torta del casar",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "15,10"
+=======
+    "precio_unidad": "15,10"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "rabadilla de ternera",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "8,00"
+=======
+    "precio_unidad": "8,00"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "rabanito",
+    "unidad": "unidad",
+<<<<<<< HEAD
+    "precio": "0,75"
+=======
+    "precio_unidad": "0,75"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "rabo de buey",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "5,95"
+=======
+    "precio_unidad": "5,95"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "rabo de vacuno",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "6,75"
+=======
+    "precio_unidad": "6,75"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "rape cola congelado",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "4,20"
+=======
+    "precio_unidad": "4,20"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "rape fresco",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "23,90"
+=======
+    "precio_unidad": "23,90"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "ravioli carne",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "5,59"
+=======
+    "precio_unidad": "5,59"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "rebozador papadum",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "4,30"
+=======
+    "precio_unidad": "4,30"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "regaliz en rama",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "10,31"
+=======
+    "precio_unidad": "10,31"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "reina luisa",
+    "unidad": "unidad",
+<<<<<<< HEAD
+    "precio": "0,75"
+=======
+    "precio_unidad": "0,75"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "relleno de txangurro",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "68,75"
+=======
+    "precio_unidad": "68,75"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "remolacha",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "1,40"
+=======
+    "precio_unidad": "1,40"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "remolacha",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "0,52"
+=======
+    "precio_unidad": "0,52"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "reposteria",
+    "unidad": "unidad",
+<<<<<<< HEAD
+    "precio": "12,69"
+=======
+    "precio_unidad": "12,69"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "reposteria sin gluten",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "9,45"
+=======
+    "precio_unidad": "9,45"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "requesón",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "4,40"
+=======
+    "precio_unidad": "4,40"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "rinones de cordero",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "3,90"
+=======
+    "precio_unidad": "3,90"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "rinones-corazon de cerdo",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "3,00"
+=======
+    "precio_unidad": "3,00"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "rodaballo fresco",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "9,95"
+=======
+    "precio_unidad": "9,95"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "romero",
+    "unidad": "manojo",
+<<<<<<< HEAD
+    "precio": "0,70"
+=======
+    "precio_unidad": "0,70"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "ruibarbo",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "5,42"
+=======
+    "precio_unidad": "5,42"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "rábano",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "0,70"
+=======
+    "precio_unidad": "0,70"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "rúcula",
+    "unidad": "unidad",
+<<<<<<< HEAD
+    "precio": "0,70"
+=======
+    "precio_unidad": "0,70"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "sacarina",
+    "unidad": "unidad",
+<<<<<<< HEAD
+    "precio": ""
+=======
+    "precio_unidad": ""
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "sake",
+    "unidad": "l",
+<<<<<<< HEAD
+    "precio": "10,45"
+=======
+    "precio_unidad": "10,45"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "sal ahumada",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "40,81"
+=======
+    "precio_unidad": "40,81"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "sal en escamas",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "64,16"
+=======
+    "precio_unidad": "64,16"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "sal especial",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "21,17"
+=======
+    "precio_unidad": "21,17"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "sal fina",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "0,25"
+=======
+    "precio_unidad": "0,25"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "sal gruesa",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "0,24"
+=======
+    "precio_unidad": "0,24"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "sal maldon",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "18,28"
+=======
+    "precio_unidad": "18,28"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "sal sobre",
+    "unidad": "unidad",
+<<<<<<< HEAD
+    "precio": "0,00"
+=======
+    "precio_unidad": "0,00"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "salami",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "4,09"
+=======
+    "precio_unidad": "4,09"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "salchicha alemana",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "6,54"
+=======
+    "precio_unidad": "6,54"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "salchicha blanca",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "2,20"
+=======
+    "precio_unidad": "2,20"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "salchicha bratwurst",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "6,54"
+=======
+    "precio_unidad": "6,54"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "salchicha cóctel",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "4,67"
+=======
+    "precio_unidad": "4,67"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "salchicha frankfurt.",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "2,60"
+=======
+    "precio_unidad": "2,60"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "salchichas parrilleras",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "3,75"
+=======
+    "precio_unidad": "3,75"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "salchichón",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "3,83"
+=======
+    "precio_unidad": "3,83"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "salchichón iberico bellota",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "10,75"
+=======
+    "precio_unidad": "10,75"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "salmonete",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "3,90"
+=======
+    "precio_unidad": "3,90"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "salmonete fresco",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "23,60"
+=======
+    "precio_unidad": "23,60"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "salmón ahumado",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "14,50"
+=======
+    "precio_unidad": "14,50"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "salmón congelado",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "4,00"
+=======
+    "precio_unidad": "4,00"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "salmón fresco",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "10,95"
+=======
+    "precio_unidad": "10,95"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "salsa agridulce",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "7,50"
+=======
+    "precio_unidad": "7,50"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "salsa de soja",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "6,61"
+=======
+    "precio_unidad": "6,61"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "salsa perrins",
+    "unidad": "unidad",
+<<<<<<< HEAD
+    "precio": "1,78"
+=======
+    "precio_unidad": "1,78"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "salsa tabasco",
+    "unidad": "lata",
+<<<<<<< HEAD
+    "precio": "1,81"
+=======
+    "precio_unidad": "1,81"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "salsa tomate ketchup",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "1,04"
+=======
+    "precio_unidad": "1,04"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "salvado",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "0,61"
+=======
+    "precio_unidad": "0,61"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "salvia",
+    "unidad": "manojo",
+<<<<<<< HEAD
+    "precio": "0,85"
+=======
+    "precio_unidad": "0,85"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "sama congelado",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "4,00"
+=======
+    "precio_unidad": "4,00"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "sama fresco",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "7,41"
+=======
+    "precio_unidad": "7,41"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "sandía",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "0,90"
+=======
+    "precio_unidad": "0,90"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "sardina congelado",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "1,80"
+=======
+    "precio_unidad": "1,80"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "sardina fresco",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "2,95"
+=======
+    "precio_unidad": "2,95"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "sardinas en conserva",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "15,63"
+=======
+    "precio_unidad": "15,63"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "sargo congelado.",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "3,95"
+=======
+    "precio_unidad": "3,95"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "sargo fresco",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "7,53"
+=======
+    "precio_unidad": "7,53"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "secreto de cerdo",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "15,73"
+=======
+    "precio_unidad": "15,73"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "sepia fresco",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "11,10"
+=======
+    "precio_unidad": "11,10"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "sesos de cordero",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "7,98"
+=======
+    "precio_unidad": "7,98"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "sesos de res",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "2,00"
+=======
+    "precio_unidad": "2,00"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "set aceite vinagre y sal",
+    "unidad": "unidad",
+<<<<<<< HEAD
+    "precio": "0,16"
+=======
+    "precio_unidad": "0,16"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "seta granel",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "6,55"
+=======
+    "precio_unidad": "6,55"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "sirope sabores",
+    "unidad": "unidad",
+<<<<<<< HEAD
+    "precio": "2,81"
+=======
+    "precio_unidad": "2,81"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "soja germinada",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "6,25"
+=======
+    "precio_unidad": "6,25"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "solomillo 3/4 congelado.",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "13,00"
+=======
+    "precio_unidad": "13,00"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "solomillo 3/4 refrig.",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "18,75"
+=======
+    "precio_unidad": "18,75"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "solomillo 4/5 congelado.",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "15,50"
+=======
+    "precio_unidad": "15,50"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "solomillo 4/5 refrig.",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "18,50"
+=======
+    "precio_unidad": "18,50"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "solomillo añojo fresc.",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "15,00"
+=======
+    "precio_unidad": "15,00"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "solomillo cerdo congelado.",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "6,00"
+=======
+    "precio_unidad": "6,00"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "solomillo cerdo iberico",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "7,95"
+=======
+    "precio_unidad": "7,95"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "solomillo ciervo congelado.",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "24,00"
+=======
+    "precio_unidad": "24,00"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "solomillo jabalí",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "15,50"
+=======
+    "precio_unidad": "15,50"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "sorbete helado",
+    "unidad": "l",
+<<<<<<< HEAD
+    "precio": "0,76"
+=======
+    "precio_unidad": "0,76"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "sucedaneo caviar negro",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "25,94"
+=======
+    "precio_unidad": "25,94"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "sucedaneo caviar rojo",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "25,94"
+=======
+    "precio_unidad": "25,94"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "sucedaneo de anguila",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "5,75"
+=======
+    "precio_unidad": "5,75"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "sumfill topfill manzana",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "5,26"
+=======
+    "precio_unidad": "5,26"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "super mixo (chocolate)",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "15,22"
+=======
+    "precio_unidad": "15,22"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "surtidos",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "19,61"
+=======
+    "precio_unidad": "19,61"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "sémola de maíz(polenta)",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "6,76"
+=======
+    "precio_unidad": "6,76"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "sémola de trigo",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "2,36"
+=======
+    "precio_unidad": "2,36"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "sésamo blanco",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "3,39"
+=======
+    "precio_unidad": "3,39"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "sésamo negro",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "8,33"
+=======
+    "precio_unidad": "8,33"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "taco pescado congelado.",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "2,12"
+=======
+    "precio_unidad": "2,12"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "taco res congelado.",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "5,60"
+=======
+    "precio_unidad": "5,60"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "tacos de cerdo congelado.",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "3,60"
+=======
+    "precio_unidad": "3,60"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "tagliatelle fresco",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "7,33"
+=======
+    "precio_unidad": "7,33"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "tallarines huevo",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "1,17"
+=======
+    "precio_unidad": "1,17"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "tallarines integrales",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "7,92"
+=======
+    "precio_unidad": "7,92"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "tapete para fondant",
+    "unidad": "unidad",
+<<<<<<< HEAD
+    "precio": "22,90"
+=======
+    "precio_unidad": "22,90"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "tarta",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "6,00"
+=======
+    "precio_unidad": "6,00"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "tarta manzana",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "7,56"
+=======
+    "precio_unidad": "7,56"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "tartaleta dulce 39 mm",
+    "unidad": "unidad",
+<<<<<<< HEAD
+    "precio": "0,07"
+=======
+    "precio_unidad": "0,07"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "tartaleta salada 39mm",
+    "unidad": "unidad",
+<<<<<<< HEAD
+    "precio": "0,07"
+=======
+    "precio_unidad": "0,07"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "tartaleta salada 49mm",
+    "unidad": "unidad",
+<<<<<<< HEAD
+    "precio": "0,08"
+=======
+    "precio_unidad": "0,08"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "tartaleta salada surtida",
+    "unidad": "unidad",
+<<<<<<< HEAD
+    "precio": "0,30"
+=======
+    "precio_unidad": "0,30"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "tempura",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "1,96"
+=======
+    "precio_unidad": "1,96"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "terrina foie",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "30,85"
+=======
+    "precio_unidad": "30,85"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "tila sobre",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "0,04"
+=======
+    "precio_unidad": "0,04"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "tinta de calamar",
+    "unidad": "unidad",
+<<<<<<< HEAD
+    "precio": "0,15"
+=======
+    "precio_unidad": "0,15"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "tocino",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "4,29"
+=======
+    "precio_unidad": "4,29"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "tocino de cerdo",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "1,25"
+=======
+    "precio_unidad": "1,25"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "tofu",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "8,75"
+=======
+    "precio_unidad": "8,75"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "tollos",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "3,33"
+=======
+    "precio_unidad": "3,33"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "tomate cherry",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "4,20"
+=======
+    "precio_unidad": "4,20"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "tomate ensalada",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "1,95"
+=======
+    "precio_unidad": "1,95"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "tomate entero",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "0,63"
+=======
+    "precio_unidad": "0,63"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "tomate frito",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "0,63"
+=======
+    "precio_unidad": "0,63"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "tomate negro",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "3,25"
+=======
+    "precio_unidad": "3,25"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "tomate pera",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "1,45"
+=======
+    "precio_unidad": "1,45"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "tomate salsa",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "1,15"
+=======
+    "precio_unidad": "1,15"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "tomate triturado",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "0,48"
+=======
+    "precio_unidad": "0,48"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "tomillo",
+    "unidad": "unidad",
+<<<<<<< HEAD
+    "precio": "0,70"
+=======
+    "precio_unidad": "0,70"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "tomillo",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "0,64"
+=======
+    "precio_unidad": "0,64"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "toronjil",
+    "unidad": "unidad",
+<<<<<<< HEAD
+    "precio": "0,50"
+=======
+    "precio_unidad": "0,50"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "tortellini espinaca",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "12,20"
+=======
+    "precio_unidad": "12,20"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "tortillas de arroz",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "6,19"
+=======
+    "precio_unidad": "6,19"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "tortitas de avena",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "11,68"
+=======
+    "precio_unidad": "11,68"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "trigo con miel",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "2,38"
+=======
+    "precio_unidad": "2,38"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "trigo fino",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "1,72"
+=======
+    "precio_unidad": "1,72"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "tripa de bacalao saladas",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "20,18"
+=======
+    "precio_unidad": "20,18"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "trompeta de la muerte deshidratada",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "41,00"
+=======
+    "precio_unidad": "41,00"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "trucha ahumada",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "4,10"
+=======
+    "precio_unidad": "4,10"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "trucha asalmonada",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "4,35"
+=======
+    "precio_unidad": "4,35"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "trufa",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "129,67"
+=======
+    "precio_unidad": "129,67"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "tubo de calamar congelado.",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "2,50"
+=======
+    "precio_unidad": "2,50"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "turrón blando",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "8,61"
+=======
+    "precio_unidad": "8,61"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "turrón chocolate",
+    "unidad": "unidad",
+<<<<<<< HEAD
+    "precio": "3,60"
+=======
+    "precio_unidad": "3,60"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "turrón de jijona",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "6,63"
+=======
+    "precio_unidad": "6,63"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "turrón liquido",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "9,91"
+=======
+    "precio_unidad": "9,91"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "té rojo",
+    "unidad": "sobre",
+<<<<<<< HEAD
+    "precio": "0,07"
+=======
+    "precio_unidad": "0,07"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "té sobre",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "0,04"
+=======
+    "precio_unidad": "0,04"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "té verde",
+    "unidad": "sobre",
+<<<<<<< HEAD
+    "precio": "0,04"
+=======
+    "precio_unidad": "0,04"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "uva blanca",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "1,45"
+=======
+    "precio_unidad": "1,45"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "uva negra",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "1,75"
+=======
+    "precio_unidad": "1,75"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "vaina de vainilla",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "35,40"
+=======
+    "precio_unidad": "35,40"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "ventresca de atún",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "37,53"
+=======
+    "precio_unidad": "37,53"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "vieira fresco",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "31,70"
+=======
+    "precio_unidad": "31,70"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "vieja fresco",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "12,50"
+=======
+    "precio_unidad": "12,50"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "viejas congelado.",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "6,50"
+=======
+    "precio_unidad": "6,50"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "viejas jareadas",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "51,25"
+=======
+    "precio_unidad": "51,25"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "vieras congelado.",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "4,50"
+=======
+    "precio_unidad": "4,50"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "vinagre agridulce",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "38,00"
+=======
+    "precio_unidad": "38,00"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "vinagre balsámico",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": ""
+=======
+    "precio_unidad": ""
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "vinagre blanco",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "0,41"
+=======
+    "precio_unidad": "0,41"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "vinagre de arroz",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "4,91"
+=======
+    "precio_unidad": "4,91"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "vinagre de jerez",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "3,97"
+=======
+    "precio_unidad": "3,97"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "vinagre de manzana",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "1,90"
+=======
+    "precio_unidad": "1,90"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "vinagre de modena",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "9,37"
+=======
+    "precio_unidad": "9,37"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "vinagre estragón",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "4,54"
+=======
+    "precio_unidad": "4,54"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "vinagre finas hierbas",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "4,68"
+=======
+    "precio_unidad": "4,68"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "vinagre macho",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "15,80"
+=======
+    "precio_unidad": "15,80"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "vinagre miniatura 20 ml",
+    "unidad": "unidad",
+<<<<<<< HEAD
+    "precio": "0,15"
+=======
+    "precio_unidad": "0,15"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "vinagre tinto",
+    "unidad": "l",
+<<<<<<< HEAD
+    "precio": "0,49"
+=======
+    "precio_unidad": "0,49"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "vino blanco",
+    "unidad": "l",
+<<<<<<< HEAD
+    "precio": "0,69"
+=======
+    "precio_unidad": "0,69"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "vino tinto",
+    "unidad": "l",
+<<<<<<< HEAD
+    "precio": "0,69"
+=======
+    "precio_unidad": "0,69"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "viruta de chocolate",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "10,01"
+=======
+    "precio_unidad": "10,01"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "viruta de trufa",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "72,22"
+=======
+    "precio_unidad": "72,22"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "viruta lámina chocolate",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "11,43"
+=======
+    "precio_unidad": "11,43"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "vol-au-vent 34mm",
+    "unidad": "unidad",
+<<<<<<< HEAD
+    "precio": "0,13"
+=======
+    "precio_unidad": "0,13"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "vol-au-vent 82mm",
+    "unidad": "unidad",
+<<<<<<< HEAD
+    "precio": "0,25"
+=======
+    "precio_unidad": "0,25"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "vol-au-vent pez 60mm",
+    "unidad": "unidad",
+<<<<<<< HEAD
+    "precio": "0,40"
+=======
+    "precio_unidad": "0,40"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "wasabi",
+    "unidad": "unidad",
+<<<<<<< HEAD
+    "precio": "2,30"
+=======
+    "precio_unidad": "2,30"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "yema liquida",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "4,10"
+=======
+    "precio_unidad": "4,10"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "yogur",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "1,24"
+=======
+    "precio_unidad": "1,24"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "yogur activvia",
+    "unidad": "unidad",
+<<<<<<< HEAD
+    "precio": "0,29"
+=======
+    "precio_unidad": "0,29"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "yogur liquido",
+    "unidad": "unidad",
+<<<<<<< HEAD
+    "precio": "0,19"
+=======
+    "precio_unidad": "0,19"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "yogur natural",
+    "unidad": "unidad",
+<<<<<<< HEAD
+    "precio": "0,17"
+=======
+    "precio_unidad": "0,17"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "yogur sabia",
+    "unidad": "unidad",
+<<<<<<< HEAD
+    "precio": "0,34"
+=======
+    "precio_unidad": "0,34"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "yogur sabores",
+    "unidad": "unidad",
+<<<<<<< HEAD
+    "precio": "0,16"
+=======
+    "precio_unidad": "0,16"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "yogur sabores bio soja",
+    "unidad": "unidad",
+<<<<<<< HEAD
+    "precio": "0,23"
+=======
+    "precio_unidad": "0,23"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "yogur sabores c-fruta",
+    "unidad": "unidad",
+<<<<<<< HEAD
+    "precio": "0,28"
+=======
+    "precio_unidad": "0,28"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "yogur vegetal",
+    "unidad": "unidad",
+<<<<<<< HEAD
+    "precio": "1,24"
+=======
+    "precio_unidad": "1,24"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "yogur vitalinea",
+    "unidad": "unidad",
+<<<<<<< HEAD
+    "precio": "0,18"
+=======
+    "precio_unidad": "0,18"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "yuca",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "2,30"
+=======
+    "precio_unidad": "2,30"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "zanahoria",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "0,63"
+=======
+    "precio_unidad": "0,63"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "zanahoria baby congelada",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "0,99"
+=======
+    "precio_unidad": "0,99"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "zanahoria congelado.",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "0,67"
+=======
+    "precio_unidad": "0,67"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "zanahoria rallada",
+    "unidad": "kg",
+<<<<<<< HEAD
+    "precio": "0,47"
+=======
+    "precio_unidad": "0,47"
+>>>>>>> extraccion_datos
+  },
+  {
+    "nombre": "ácido de frutos",
+    "unidad": "l",
+<<<<<<< HEAD
+    "precio": "8,53"
+  }
+]
+=======
+    "precio_unidad": "8,53"
+  }
+]
+>>>>>>> extraccion_datos

@@ -1,0 +1,152 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap');
+
+:root {
+  /* Colores */
+  --color-rojo-engranaje: #e34234;
+  --color-negro-tipografia: #1f1f1f;
+  --color-gris-escudo: #e5e8e3;
+  --color-blanco: #ffffff;
+  --color-verde-grisaceo: #a7b0a2;
+  --color-gris-oscuro: #3b3b3b;
+  --color-rojo-oscuro: #b32e25;
+  --color-gris-claro: #f2f2f2;
+
+  --color-fondo: var(--color-blanco);
+  --color-texto: var(--color-negro-tipografia);
+  --color-principal: var(--color-rojo-engranaje);
+  --color-hover: var(--color-rojo-oscuro);
+  --color-borde: var(--color-gris-escudo);
+}
+
+/* Reset general */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+
+/* Container Base con Flex para footer abajo */
+html,
+body {
+  height: 100%;
+  min-width: 350px;
+}
+
+body {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  background-color: var(--color-fondo);
+  color: var(--color-texto);
+}
+
+.containerTemplate {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+}
+
+/* HEADER */
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  background-color: var(--color-gris-claro);
+  height: 60px; /* header más pequeño */
+  z-index: 1000;
+}
+
+.header img {
+  width: clamp(50px, 12%, 120px);
+  height: auto;
+  object-fit: contain;
+  margin-left: 1rem;
+}
+
+.appName {
+  font-size: clamp(1.2rem, 2vw, 2rem);
+  flex-grow: 1;
+  text-align: center;
+  color: var(--color-texto);
+}
+
+/* NAV */
+.navHeader {
+  display: flex; /* visible en escritorio */
+  gap: 1.5rem;
+}
+
+.navHeader ul {
+  list-style: none;
+  display: flex;
+  gap: 1.5rem;
+  margin-right: 1rem;
+}
+
+.navHeader a {
+  text-decoration: none;
+  color: var(--color-texto);
+  font-weight: 600;
+}
+
+.navHeader a:hover {
+  color: var(--color-principal);
+}
+
+/* MAIN */
+.main {
+  flex: 1;
+  padding: 2rem;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+}
+
+/* FOOTER */
+.footer {
+  background-color: var(--color-gris-claro);
+  padding: 1rem 2rem;
+  text-align: center;
+  color: var(--color-texto);
+  font-size: 0.9rem;
+}
+
+/* BOTÓN HAMBURGUESA */
+.menu-toggle {
+  display: none;
+  flex-direction: column;
+  justify-content: space-between;
+  width: 26px;
+  height: 20px;
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: 0;
+  z-index: 2000;
+  margin-right: 1rem;
+}
+
+.menu-toggle .bar {
+  height: 3px;
+  width: 100%;
+  background-color: var(--color-texto);
+  border-radius: 3px;
+  transition: all 0.3s ease;
+}
+
+.menu-toggle.open .bar:nth-child(1) {
+  transform: rotate(45deg) translateY(8px);
+}
+.menu-toggle.open .bar:nth-child(2) {
+  opacity: 0;
+}
+.menu-toggle.open .bar:nth-child(3) {
+  transform: rotate(-45deg) translateY(-8px);
+}
+
+.menu {
+  padding: 0.5rem 1.5rem;
+}
