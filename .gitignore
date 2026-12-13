@@ -1,0 +1,29 @@
+# Build outputs and caches (regenerable) — each sub-project keeps its own sources and config
+target/
+out/
+bin/
+obj/
+build/
+dist/
+__pycache__/
+*.pyc
+*.class
+.venv/
+venv/
+node_modules/
+.vs/
+packages/
+.gradle/
+
+
+# Secrets / local environment
+.env
+.env.local
+google-services.json
+google-services.xml
+*.pfx
+*.keystore
+
+# OS / editor noise
+.DS_Store
+Thumbs.db
